@@ -46,7 +46,7 @@ Running it for several months surfaced issues that I treated as defects against 
 
 ## Where it stands
 
-I've paused the monthly schedule and now publish only posts I've reviewed, since quality matters more than volume. The pipeline still runs on demand.
+I've paused the monthly schedule and taken the AI-drafted posts off the site: for a portfolio, a few reviewed pieces are worth more than a steady feed. The pipeline itself still works and can run on demand.
 
 ## What it shows
 

@@ -42,9 +42,11 @@ theme:
 
 plugins:
   - search
-  - blog:
-      archive: false
-      categories: false
+  # Blog hidden while job-hunting; posts stay in docs/blog. To bring it back,
+  # re-enable these lines, add Blog to nav and remove exclude_docs below.
+  # - blog:
+  #     archive: false
+  #     categories: false
 
 markdown_extensions:
   - attr_list
@@ -66,6 +68,9 @@ markdown_extensions:
   - md_in_html
   - tables
   - pymdownx.details
+
+exclude_docs: |
+  blog/
 
 nav:
   - Home: index.md
@@ -126,9 +131,6 @@ nav:
           - Thematic Analysis of Input Database: background/masters/thematic-analysis-of-input-database.md
       - BSc Mechatronics: background/bsc-mechatronics.md
       - BSc Screen Practice: background/bsc-screen-practice.md
-
-  - Blog:
-      - blog/index.md
 
   - Contact: contact.md
 
