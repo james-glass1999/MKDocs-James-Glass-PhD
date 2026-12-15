@@ -1,3 +1,3 @@
-# AI Blog
+# Blog
 
-Welcome to the AI Blog.
+Articles on technical writing, documentation and business analysis.

@@ -1,5 +1,12 @@
 # Training & Development
 
+## Business Analysis
+- **IIBA Entry Certificate in Business Analysis (ECBA)** — IIBA (2026)
+- Business Analyst (ECBA) Certificate Preparation Specialisation — SkillUp / Coursera (2026)
+- Business Analysis: Process Modeling and Requirements Gathering — SkillUp / Coursera (2026)
+- Business Analysis: Project and Stakeholder Management — SkillUp / Coursera (2026)
+- BA Fundamentals — Jeremy Aschenbrenner, Udemy (2025)
+
 ## AI & Emerging Tech
 - Agentic AI for Developers — LinkedIn Learning (2025)
 - Intro to LLMs & Intro to AI Agents — Codecademy (2025)

@@ -1,0 +1,53 @@
+# AI Publishing Pipeline: GitHub Actions + Claude API
+
+**Role:** Designer and builder (personal project) · **Tools:** GitHub Actions, Anthropic Claude API, Python, MkDocs Material, GitHub Pages
+
+## The goal
+
+I wanted this site to publish regular articles with as little manual work as possible, without losing control over quality or consistency.
+
+## Requirements
+
+| Requirement | Why it mattered |
+|---|---|
+| Runs on a schedule with no manual steps | The point was to save time |
+| Output matches the site's blog format (front matter, dates, excerpt marker) | Badly formatted posts break the site build |
+| Each post is labelled as AI-assisted | Readers should know how content was made |
+| Topics don't repeat | Repetition undermines the blog's credibility |
+| The site never deploys if a post breaks the build | Protects the live site |
+
+## How it works
+
+```mermaid
+flowchart LR
+  A[Monthly schedule<br/>or manual run] --> B[Read titles of<br/>existing posts]
+  B --> C[Claude API drafts post<br/>avoiding those topics]
+  C --> D{Duplicate<br/>title?}
+  D -- Yes --> E[Stop the run]
+  D -- No --> F[Add front matter,<br/>tags and AI label]
+  F --> G[Commit to repo]
+  G --> H[Strict MkDocs build]
+  H --> I[Deploy to<br/>GitHub Pages]
+```
+
+1. A GitHub Actions workflow runs on a monthly schedule, or on demand.
+2. A Python step calls the Claude API with a prompt that sets the structure, length and topic rules.
+3. The script turns the response into a blog post: title, date, post-specific tags, an "AI-assisted content" notice and an excerpt marker.
+4. The post is committed back to the repository.
+5. A second workflow builds the site in **strict mode**, so any broken link or bad file stops the deploy, then publishes to GitHub Pages.
+
+## What went wrong, and how I fixed it
+
+Running it for several months surfaced issues that I treated as defects against the requirements:
+
+- **Duplicate H1 headings and broken excerpts:** fixed by moving the title into front matter and enforcing the excerpt marker in the prompt.
+- **Topic repetition:** the model kept returning to the same themes, and two posts ended up with the same title. Root cause: the model had no memory of earlier posts. Fix: the workflow now reads every existing title, passes the list into the prompt, and stops the run if a duplicate still appears.
+- **Generic tags:** every post had the same three tags. The model now suggests 2–4 tags per post.
+
+## Where it stands
+
+I've paused the monthly schedule and now publish only posts I've reviewed, since quality matters more than volume. The pipeline still runs on demand.
+
+## What it shows
+
+The same loop I'd use as a BA: define requirements, build, observe real behaviour, trace each defect to its root cause, and change the process, not just the output.

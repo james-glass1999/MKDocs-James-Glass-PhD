@@ -1,79 +1,123 @@
-# Welcome to James Glass 
+---
+title: James Glass, PhD | Business Analyst
+hide:
+  - navigation
+  - toc
+---
 
-## About Me
-<img src="assets/james2.png" width="260" 
-     style="float: left; margin-right: 24px; margin-bottom: 12px; border-radius: 6px;" />
+<div class="hero" markdown>
 
-**Senior Technical Writer | Developer Enablement & Systems Documentation**
+<img src="assets/james2.png" alt="James Glass" class="hero-photo" />
 
-I'm **James Glass, PhD**, a Senior Technical Writer specialising in complex systems, developer enablement, and data-driven documentation.
+<div markdown>
 
-I work closely with engineering, product, and operational teams to make platforms, workflows, and tools clear, usable, and scalable—helping organisations deliver better digital products and experiences.
+# James Glass, PhD
 
-My work is centered around three pillars:
+**Business Analyst · IIBA ECBA certified · 8 years at King (Activision Blizzard)**
 
-- **Technical Writing & Docs-as-Code** – Creating clear, scalable documentation using modern, automated workflows  
-- **Developer Enablement** – Supporting developers and internal teams through effective documentation and tooling  
-- **Knowledge Management & Strategy** – Designing documentation systems that scale with teams and products  
+I turn stakeholder needs into clear requirements, processes and measurable results.
 
-<div style="clear: both;"></div>
+At King I did business analysis under a documentation title: I built the case for change, gathered and prioritised requirements, modelled processes and measured the outcome. Since then I've formalised that work with the IIBA ECBA.
+
+**Open to Business Analyst roles in Barcelona (hybrid) or remote.**
+
+[:material-file-download: Download CV](assets/James_Glass_CV_Business_Analyst.pdf){ .md-button .md-button--primary }
+[:material-email: Email me](contact.md){ .md-button .js-email }
+[:material-linkedin: LinkedIn](https://www.linkedin.com/in/jamesglassphd){ .md-button }
+
+</div>
+
+</div>
 
 ---
 
-## Summary
+## Results at King
 
-Data-informed Senior Technical Writer and Documentation Manager with extensive experience documenting complex systems, workflows, and internal platforms.
+<div class="stats" markdown>
 
-Proven partner to Product, Engineering, and Design teams, delivering clear, structured documentation aligned with product development and operational needs. Experienced in documenting system behaviour, user workflows, and data-driven processes in high-scale environments.
+<div class="stat" markdown>
+<span class="stat-num">50% → 70%</span>
+<span class="stat-label">Stakeholder satisfaction</span>
+</div>
 
-Strong focus on using data to measure documentation effectiveness, including KPI tracking, user feedback analysis, and continuous content improvement.
+<div class="stat" markdown>
+<span class="stat-num">−20%</span>
+<span class="stat-label">Support tickets</span>
+</div>
 
-Expertise in Docs-as-Code workflows, developer enablement, and emerging AI-assisted documentation practices.
+<div class="stat" markdown>
+<span class="stat-num">65% → 80%</span>
+<span class="stat-label">Search and navigation satisfaction</span>
+</div>
 
----
+<div class="stat" markdown>
+<span class="stat-num">3 → 6</span>
+<span class="stat-label">Team grown as DevRel Manager</span>
+</div>
 
-### Key Skills
-
-- **Technical Documentation & Information Architecture** – Structuring, authoring, and maintaining clear, user-focused documentation  
-- **Systems & Workflow Documentation** – Documenting processes, integrations, and platform behaviour  
-- **Docs-as-Code** – Markdown, Git/GitHub workflows, CI/CD pipelines  
-- **Developer Enablement** – API and SDK documentation (working knowledge), OpenAPI/Swagger, internal tooling support  
-- **Product & Project Collaboration** – Requirements gathering, sprint planning, roadmap alignment, stakeholder management  
-- **Knowledge Management** – Content strategy, governance, and lifecycle management  
-- **Data & Analytics** – Looker Studio, SQL (working knowledge), BigQuery, experimentation and KPI tracking  
-- **Tools** – Jira, Confluence, Trello, Miro, Google Sheets, Jupyter  
-
----
-
-## What Drives Me
-
-I’m passionate about **simplifying complexity**—translating technical systems, workflows, and data into clear, usable documentation that supports both technical and non-technical users.
-
-I’m particularly interested in how documentation supports **scalable digital platforms**, where clarity in systems, processes, and data flows directly impacts product quality and user experience.
-
-I also have a growing focus on **AI and intelligent systems**, exploring how they can enhance documentation, improve discoverability, and support developer workflows.
+</div>
 
 ---
 
-## Beyond Work
+## Featured work
 
-![beach1](assets/beach1.png){ width="350" }
+<div class="grid cards" markdown>
 
-Outside of work, I find balance and inspiration through creative and active pursuits:
+-   :material-swap-horizontal-bold: **Moving King's engine docs off Confluence**
 
-- 📸 **Photography** – capturing moments and visual storytelling  
-- 🥾 **Hiking** – exploring nature and disconnecting from screens  
-- 🎬 **Film** – from documentaries to creative cinema  
+    ---
 
-I’m also interested in the intersection of **technology, media, and human behaviour**, and how innovations like AI are shaping how we create and share knowledge.
+    Business case, stakeholder elicitation, MoSCoW, personas and a gap analysis across about 1,300 pages.
+
+    [:octicons-arrow-right-24: Read the case study](case-studies/docs-platform-migration.md)
+
+-   :material-sitemap: **Lirafin: BABOK applied to a startup**
+
+    ---
+
+    Stakeholder analysis, swimlane process model, RACI, risk register and a MoSCoW-prioritised backlog for an AI fintech.
+
+    [:octicons-arrow-right-24: See the BA artifacts](business-analysis/index.md)
+
+-   :material-robot-outline: **AI publishing pipeline**
+
+    ---
+
+    A GitHub Actions + Claude API workflow that drafts posts for this site, including the requirements and fixes behind it.
+
+    [:octicons-arrow-right-24: Read the case study](case-studies/ai-publishing-pipeline.md)
+
+</div>
 
 ---
 
-## Connect With Me
+## What colleagues say
 
-!!! note "Learn more"
+!!! quote ""
+    "A natural facilitator and communicator, able to bridge gaps across teams and ensure alignment even in challenging situations."
 
-    Visit my [LinkedIn](https://www.linkedin.com/in/james-glass-phd-206b7b3/)
-    
-    Visit my [WordPress](https://thewritingtimesblog.wordpress.com)
+    **John Millar**, Director of Engineering, King
+
+!!! quote ""
+    "Always a step ahead when it comes to anticipating team needs."
+
+    **Barbara Polignano**, Product Leader, King
+
+[Read all recommendations](references/quotes.md)
+
 ---
+
+## Skills
+
+- **Business analysis:** requirements elicitation, workshop facilitation, stakeholder analysis, process modelling (as-is / to-be), gap analysis, business cases, risk, MoSCoW, traceability, user personas, root cause analysis
+- **Delivery:** Agile (Scrum / Kanban), SDLC and release alignment, OKR and KPI tracking
+- **Data:** SQL and Python (Pandas) basics, Looker Studio, BigQuery, survey and CSAT analysis
+- **Tools:** Jira, Confluence, GitHub, SharePoint, MkDocs, Swagger / OpenAPI
+- **AI:** Claude, ChatGPT, Copilot, prompt engineering, AI-assisted workflow automation
+- **Languages:** English (native), Spanish (professional), Catalan (A2)
+
+---
+
+## Beyond work
+
+Outside work I'm into photography, hiking and film. I'm also interested in how technology and AI are changing the way people create and share knowledge.

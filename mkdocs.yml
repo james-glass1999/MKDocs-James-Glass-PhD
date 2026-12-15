@@ -1,4 +1,5 @@
-site_name: "James Glass | Technical Writing | Developer Enablement | AI-Driven Docs"
+site_name: "James Glass, PhD | Business Analyst | IIBA ECBA"
+site_description: "Business Analyst (IIBA ECBA) with 8 years at King turning stakeholder needs into requirements, processes and measurable results. Barcelona or remote."
 site_url: https://thewritingtimes.blog
 
 theme:
@@ -62,13 +63,60 @@ markdown_extensions:
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
   - admonition
+  - md_in_html
+  - tables
   - pymdownx.details
 
 nav:
   - Home: index.md
 
-  - Background:
+  - Case Studies:
+      - Overview: case-studies/index.md
+      - Moving King's Docs off Confluence: case-studies/docs-platform-migration.md
+      - AI Publishing Pipeline: case-studies/ai-publishing-pipeline.md
+
+  - Business Analysis:
+      - Overview: business-analysis/index.md
+      - Stakeholder Analysis: business-analysis/stakeholder-analysis.md
+      - Process Modeling: business-analysis/process-modeling.md
+      - Risk & Requirements: business-analysis/risk-and-requirements.md
+      - User Stories & Use Cases: business-analysis/user-stories-and-use-cases.md
+
+  - Work Samples:
+      - Overview: work-samples/index.md
+      - Developer Docs:
+          - Online Order API: api-examples/online-order-api.md
+          - Pulse API Reference: api-examples/pulse-api-reference.md
+          - Unity Onboarding Docs:
+              - Overview: game-docs-example/index.md
+              - Onboarding Overview: game-docs-example/onboarding/onboarding-overview.md
+              - New Starter Guide: game-docs-example/onboarding/new-starter-guide.md
+              - First Week Checklist: game-docs-example/onboarding/first-week-checklist.md
+              - Project Tour: game-docs-example/onboarding/project-tour.md
+              - GameObjects and Components: game-docs-example/core/gameobjects-and-components.md
+              - Installation: game-docs-example/getting-started/installation.md
+              - Project Setup: game-docs-example/getting-started/project-setup.md
+              - First Scene: game-docs-example/getting-started/first-scene.md
+      - Data & Analytics:
+          - New York Restaurants (SQL): sql-examples/new-york-restaurants.md
+          - SQLite: sql-examples/sqlite.md
+          - Trends in Startups (SQL): sql-examples/trends-in-startups.md
+          - Dashboards: dashboard/index.md
+          - Dashboard Example One: dashboard/dashboard-example-one.md
+          - Dashboard Example Two: dashboard/dashboard-example-two.md
+      - Diagrams: diagrams.md
+      - Client Writing:
+          - Overview: examples/index.md
+          - CAD Trends: examples/cad-trends.md
+          - CAD Software: examples/cad-software.md
+          - Start with elecworks: examples/start-with-elecworks.md
+          - Divorce in Spain: examples/rdb-abogados:-divorce.md
+          - Franchising in Spain: examples/rdb-abogados:-excel-in-franchising.md
+          - NIE Numbers in Spain: examples/rdb-abogados:-nie-number.md
+
+  - Experience:
       - Experience: background/experience.md
+      - Recommendations: references/quotes.md
       - Training and Development: background/training-and-development.md
       - PhD: background/phd.md
       - Masters:
@@ -79,58 +127,10 @@ nav:
       - BSc Mechatronics: background/bsc-mechatronics.md
       - BSc Screen Practice: background/bsc-screen-practice.md
 
-  - Business Analysis:
-      - Overview: business-analysis/index.md
-      - Stakeholder Analysis: business-analysis/stakeholder-analysis.md
-      - Process Modeling: business-analysis/process-modeling.md
-      - Risk & Requirements: business-analysis/risk-and-requirements.md
-      - User Stories & Use Cases: business-analysis/user-stories-and-use-cases.md
+  - Blog:
+      - blog/index.md
 
-  - Game Engine Docs:
-      - Overview: game-docs-example/index.md
-      - Onboarding:
-          - Overview: game-docs-example/onboarding/onboarding-overview.md
-          - New Starter Guide: game-docs-example/onboarding/new-starter-guide.md
-          - First Week Checklist: game-docs-example/onboarding/first-week-checklist.md
-          - Project Tour: game-docs-example/onboarding/project-tour.md
-      - Core Concepts:
-          - GameObjects and Components: game-docs-example/core/gameobjects-and-components.md
-      - Getting Started:
-          - Installation: game-docs-example/getting-started/installation.md
-          - Project Setup: game-docs-example/getting-started/project-setup.md
-          - First Scene: game-docs-example/getting-started/first-scene.md
-
-  - AI Blog:
-    - Overview: blog/index.md
-
-  - Blog Examples:
-      - Overview: examples/index.md
-      - CAD Trends: examples/cad-trends.md
-      - CAD Software: examples/cad-software.md
-      - Start with elecworks: examples/start-with-elecworks.md
-      - Divorce in Spain: examples/rdb-abogados:-divorce.md
-      - Franchising in Spain: examples/rdb-abogados:-excel-in-franchising.md
-      - NIE Numbers in Spain: examples/rdb-abogados:-nie-number.md
-
-  - API Examples:
-      - Online Order API: api-examples/online-order-api.md
-      - Pulse API Reference: api-examples/pulse-api-reference.md
-
-  - SQL Examples:
-      - New York Restaurants: sql-examples/new-york-restaurants.md
-      - SQLite: sql-examples/sqlite.md
-      - Trends in Startups: sql-examples/trends-in-startups.md
-
-  - Diagrams: diagrams.md
-
-  - Dashboard:
-      - Overview: dashboard/index.md
-      - Dashboard Example One: dashboard/dashboard-example-one.md
-      - Dashboard Example Two: dashboard/dashboard-example-two.md
-
-  - References:
-      - Overview: references/index.md
-      - Quotes: quotes.md
+  - Contact: contact.md
 
 extra:
   analytics:
@@ -138,10 +138,13 @@ extra:
     property: G-DFB5D1HK5Q
   social:
     - icon: material/linkedin
-      link: https://www.linkedin.com/in/james-glass-phd-206b7b3/
+      link: https://www.linkedin.com/in/jamesglassphd
 
 extra_css:
   - assets/stylesheets/extra.css
+
+extra_javascript:
+  - assets/js/contact.js
 
 copyright: "Copyright © 2025–2026 James Glass"
 

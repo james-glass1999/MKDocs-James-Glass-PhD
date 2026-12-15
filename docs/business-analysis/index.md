@@ -1,6 +1,9 @@
 # Applying BABOK to Real Businesses
 
-A second track alongside technical writing: applying BABOK v3 to real, early-stage companies rather than case-study exercises.
+!!! success "IIBA ECBA certified (2026)"
+    Formal BA training in requirements, process modelling, stakeholder analysis and risk, applied below to a real company.
+
+Applying BABOK v3 to real, early-stage companies rather than case-study exercises.
 
 This section covers Business Analysis work I've taken on: stakeholder analysis, process modeling, requirements definition, and risk analysis, applied to actual companies rather than training scenarios. The two disciplines share a common thread. Both are about translating complexity into something clear enough for the right audience to act on, whether that audience is a developer reading documentation or a founder trying to see their own process for the first time.
 
@@ -19,4 +22,4 @@ This list will grow as more engagements are completed.
 
 Each page includes the actual artifacts produced, diagrams, registers, and matrices, not just a summary of the approach.
 
-[Previous Dashboard](https://thewritingtimes.blog/dashboard/) [Next Stakeholder Analysis](stakeholder-analysis.md)
+[Start: Stakeholder Analysis](stakeholder-analysis.md){ .md-button }

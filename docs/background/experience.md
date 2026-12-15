@@ -1,56 +1,63 @@
-# Professional Experience
+# Experience
 
-## King
+[:material-file-download: Download full CV (PDF)](../assets/James_Glass_CV_Business_Analyst.pdf){ .md-button .md-button--primary }
 
-### Documentation Manager · Senior Technical Writer  
-**Barcelona · 2022 – Sept 2025**
+## King (Activision Blizzard) · Barcelona
 
-- Led a documentation and developer enablement team supporting internal engineering workflows and tools.
-- Managed documentation strategy and OKR planning; mentored DevRel team members.
-- Planned, wrote, and maintained user guides, release notes, FAQs, and internal feature documentation.
-- Collaborated with Engineering, Product, UX, QA, and PM teams to scope requirements and deliver documentation for complex internal systems.
-- Drove adoption of internal tools through structured documentation, KPIs, targeted training, and workflow improvements.
-- Improved cross-team communication and feedback loops, enhancing product support and tool usability.
+### DevRel Manager
+**Aug 2023 – Oct 2025**
 
----
+- Built the case for replacing Confluence, documenting its shortfalls as a risk, then led migration of game engine documentation to a Docs-as-Code platform (GitHub/MkDocs), basing the information architecture redesign on CSAT, survey and stakeholder analysis. [Read the case study](../case-studies/docs-platform-migration.md)
+- Met users and stakeholders to elicit documentation requirements, prioritised them using MoSCoW, and created user personas so content and navigation decisions reflected real user needs
+- Modelled documentation processes end to end in workflow diagrams and ran a gap analysis across a library of about 1,300 pages, restructuring it and building documentation into the SDLC; search and navigation satisfaction rose from 65% to 80%
+- Facilitated feature-release workshops for game teams, backed by a data-driven feedback loop and a help-channel bot that dealt with recurring issues at the source, cutting support tickets by 20%
+- Turned Product Education into a formal Developer Relations practice (team grown from 3 to 6) and owned OKR strategy for game engine documentation, aligning delivery with Product and Engineering; stakeholder satisfaction rose from 50% to 70%
+- Identified automation opportunities and introduced AI-assisted workflows (Claude), reducing developer review time
 
-### Senior Technical Writer  
-**Barcelona · 2019 – 2022**
+### Product Education Manager
+**Aug 2022 – Aug 2023**
 
-- Authored and maintained internal user documentation aligned with engineering requirements and product roadmaps.
-- Conducted user research and implemented improvements informed by analytics and qualitative feedback.
-- Managed release notes and content strategy using Docs-as-Code workflows and UX writing principles.
-- Improved documentation processes, increasing engagement and discoverability across engineering teams.
-- Partnered with cross-functional stakeholders to ensure documentation readiness for release milestones.
+- Owned team strategy, roadmap and quality standards, lifting documentation quality by 20% through closer alignment with Engineering
+- Advised senior stakeholders, surfacing risks and dependencies early to keep initiatives on track
+- Aligned documentation delivery with Engineering and Product release cycles
+- Produced FAQs, user guides, release notes and feature documentation, speeding up onboarding by 20% and reducing support questions
 
----
+### Senior Technical Writer
+**Nov 2017 – Aug 2022**
 
-### Technical Writer / Evangelist  
-**Barcelona · 2018 – 2019**
-
-- Created and managed technical content for the internal engineering blog.
-- Promoted engineering storytelling, improving visibility of technical initiatives.
-- Published monthly articles in partnership with engineering teams.
-- Contributed to employer branding through consistent, high-quality technical narratives.
-
----
-
-### Technical Writer  
-**Barcelona · 2017 – 2018**
-
-- Authored documentation for internal game tools, editors, and production systems.
-- Conducted user research; developed templates and Information Architecture (IA) structures to improve documentation consistency.
+- Set up a standing validation cycle with Engineering, QA and Product subject-matter experts to check documentation against delivered functionality
+- Planned and tracked documentation work in Jira sprints, linking documentation tickets to related Engineering and product tickets for end-to-end traceability
+- Partnered with Product and Engineering to turn feature launches into structured documentation within agreed SLAs
+- Standardised documentation templates across teams, improving time-to-publish and consistency
+- Liaised between Engineering, Marketing and PR, balancing competing cross-functional priorities
+- Managed end-to-end delivery of the King Tech Blog, explaining internal engineering work to an external, non-specialist audience
 
 ---
 
-## Trace Software International
+## Trace Software International · Barcelona
 
-### Temp – Technical Writer  
-**Barcelona · 2017**
+### Technical Writer
+**May 2017 – Nov 2017**
 
-- Authored and edited technical brochures and product documentation.
-- Collaborated with Engineering, UX, and PM teams to deliver clear, consistent outputs.
-- Introduced UX writing and content design improvements.
+- Produced user-focused documentation for specialist energy modelling and electrical design software
 
+---
 
+## Earlier experience
 
+- **Corporate Communications, Citibank International**, Barcelona (2012–2014): process manuals, white papers and internal communications
+- **Content and marketing roles** at NordPay Financial, OctaFX, RDB Abogados, I AM BARCELONA and Social Art, Barcelona (2015–2017): KPI-driven campaigns, Google Analytics tracking, multilingual content
+- **TEFL Teacher**, Aula Emi & Mil·lenari, Vic (2009–2012)
+- **HR and Digital Marketing**, Inverclyde Leisure, UK (2004–2009)
+- **Equipment Engineer**, NEC Semiconductors, UK (2000–2004)
+
+---
+
+## Education
+
+- **PhD, Communications** · **Master's, Social Communications** — Universitat Pompeu Fabra, Barcelona ([PhD](phd.md))
+- **BSc, Mechatronics Engineering** · **BA, Screen Practice** — University of Paisley, Scotland
+
+## Languages
+
+English (native) · Spanish (professional working proficiency) · Catalan (A2)
