@@ -51,7 +51,7 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/site-v3.css">
+      <link rel="stylesheet" href="../assets/stylesheets/site-v4.css">
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -2225,6 +2225,24 @@
         
       
       
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Contact
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
       <a href="./" class="md-nav__link md-nav__link--active">
         
   
@@ -2241,6 +2259,36 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#other-ways-to-reach-me" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Other ways to reach me
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -2266,6 +2314,25 @@
     
   
   
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#other-ways-to-reach-me" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Other ways to reach me
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
 </nav>
                   </div>
                 </div>
@@ -2290,7 +2357,37 @@
 
 
 <h1 id="contact">Contact</h1>
-<p>I'm open to <strong>Business Analyst</strong> roles in Barcelona (hybrid) or remote.</p>
+<p>I'm open to <strong>Business Analyst</strong> roles in Barcelona (hybrid) or remote. Send me a message and I'll reply within a couple of working days.</p>
+<form class="contact-form" id="contact-form" action="https://formspree.io/f/xyejjaql" method="POST">
+  <label for="cf-name">Name</label>
+  <input id="cf-name" type="text" name="name" autocomplete="name" required>
+
+  <label for="cf-email">Email</label>
+  <input id="cf-email" type="email" name="email" autocomplete="email" required>
+
+  <label for="cf-company">Company <span class="optional">(optional)</span></label>
+  <input id="cf-company" type="text" name="company" autocomplete="organization">
+
+  <label for="cf-reason">What's this about?</label>
+  <select id="cf-reason" name="reason" required>
+    <option value="" disabled selected>Choose one</option>
+    <option>A Business Analyst role</option>
+    <option>A contract or freelance project</option>
+    <option>A documentation or knowledge management role</option>
+    <option>Something else</option>
+  </select>
+
+  <label for="cf-message">Message</label>
+  <textarea id="cf-message" name="message" rows="6" required></textarea>
+
+  <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <input type="hidden" name="_subject" value="New message from thewritingtimes.blog">
+
+  <button type="submit" class="md-button md-button--primary">Send message</button>
+  <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
+</form>
+
+<h2 id="other-ways-to-reach-me">Other ways to reach me</h2>
 <ul>
 <li><strong>Email:</strong> <span class="js-email-text">jamesglassphd [at] outlook [dot] com</span></li>
 <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/jamesglassphd">linkedin.com/in/jamesglassphd</a></li>
@@ -2402,7 +2499,7 @@
     
       <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
-        <script src="../assets/js/contact.js"></script>
+        <script src="../assets/js/contact-v2.js"></script>
       
     
   </body>
