@@ -141,10 +141,10 @@ extra:
       link: https://www.linkedin.com/in/jamesglassphd
 
 extra_css:
-  - assets/stylesheets/site-v3.css
+  - assets/stylesheets/site-v4.css
 
 extra_javascript:
-  - assets/js/contact.js
+  - assets/js/contact-v2.js
 
 copyright: "Copyright © 2025–2026 James Glass"
 
