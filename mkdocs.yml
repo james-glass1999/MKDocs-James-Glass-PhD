@@ -4,6 +4,7 @@ site_url: https://thewritingtimes.blog
 
 theme:
   name: material
+  custom_dir: overrides
   font:
     text: Merriweather Sans
   logo: assets/james2.png
@@ -26,19 +27,19 @@ theme:
     - header.autohide
 
   palette:
-    - scheme: slate
-      toggle:
-        icon: material/weather-sunny
-        name: Dark mode
-      primary: green
-      accent: deep-purple
-
     - scheme: default
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-night
-        name: Light mode
-      primary: blue
-      accent: deep-orange
+        name: Switch to dark mode
+
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
 
 plugins:
   - search
@@ -135,15 +136,12 @@ nav:
   - Contact: contact.md
 
 extra:
-  analytics:
-    provider: google
-    property: G-DFB5D1HK5Q
   social:
     - icon: material/linkedin
       link: https://www.linkedin.com/in/jamesglassphd
 
 extra_css:
-  - assets/stylesheets/site-v2.css
+  - assets/stylesheets/site-v3.css
 
 extra_javascript:
   - assets/js/contact.js
