@@ -25,14 +25,16 @@ figure figcaption {
   .float-right, .float-left { float: none; display: block; margin: 0 auto 1rem; max-width: 100%; }
 }
 
-/* Home page hero */
-.hero { display: flex; gap: 2rem; align-items: flex-start; }
-.hero-photo { width: 260px; border-radius: 8px; flex-shrink: 0; }
-.hero h1 { margin-bottom: 0.4rem; }
+/* Home page hero: photo stretches to the height of the text and buttons */
+.hero { display: flex; gap: 2.5rem; align-items: stretch; }
+.hero-photo { flex: 0 0 300px; min-height: 300px; background-size: cover; background-position: center; border-radius: 8px; }
+.hero h1 { margin-bottom: 0.4rem; margin-top: 0; }
 .hero .md-button { margin: 0.3rem 0.4rem 0.3rem 0; }
+.hero > div:last-child > :last-child { margin-bottom: 0; }
+.hero > div:last-child > :first-child { margin-top: 0; }
 @media (max-width: 700px) {
   .hero { flex-direction: column; align-items: center; text-align: center; gap: 1rem; }
-  .hero-photo { width: 220px; }
+  .hero-photo { flex: 0 0 auto; width: 240px; height: 320px; min-height: 0; }
 }
 
 /* Results strip */

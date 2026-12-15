@@ -7,7 +7,7 @@ hide:
 
 <div class="hero" markdown>
 
-<img src="assets/james2.png" alt="James Glass" class="hero-photo" />
+<div class="hero-photo" role="img" aria-label="James Glass speaking at a King tech event" style="background-image: url('assets/james2.png');"></div>
 
 <div markdown>
 
