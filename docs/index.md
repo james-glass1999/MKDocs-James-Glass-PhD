@@ -70,7 +70,7 @@ I’m also interested in the intersection of **technology, media, and human beha
 ---
 
 ## Connect With Me
----
+
 !!! note "Learn more"
 
     Visit my [LinkedIn](https://www.linkedin.com/in/james-glass-phd-206b7b3/)

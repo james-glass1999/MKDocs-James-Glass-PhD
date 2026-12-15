@@ -48,6 +48,15 @@ jobs:
           # Initialise the Anthropic client (uses ANTHROPIC_API_KEY from environment)
           client = anthropic.Anthropic()
 
+          # Collect the titles of every existing post so Claude doesn't repeat a topic
+          posts_dir = Path("docs/blog/posts")
+          existing_titles = []
+          for post in sorted(posts_dir.glob("*.md")):
+              match = re.search(r'^title:\s*"?(.*?)"?\s*$', post.read_text(encoding="utf-8"), re.M)
+              if match:
+                  existing_titles.append(match.group(1))
+          already_written = "\n".join(f"- {t}" for t in existing_titles) or "- (none yet)"
+
           # Send a prompt to Claude to generate a technical writing blog post
           message = client.messages.create(
               model="claude-sonnet-4-6",
@@ -63,7 +72,12 @@ jobs:
                           "Choose a fresh topic such as: API documentation best practices, "
                           "style guides, developer onboarding, content strategy, "
                           "or AI tools for technical writers. "
+                          "These posts have already been published. Pick a topic that is clearly "
+                          "different from ALL of them, not a reworded version of one:\n"
+                          f"{already_written}\n\n"
                           "The FIRST line of your response must be a markdown H1 title, e.g. # Your Title Here. "
+                          "The SECOND line must be: Tags: followed by 2-4 short lowercase tags "
+                          "that describe this post, separated by commas. "
                           "Then write a short intro paragraph of 2-3 sentences. "
                           "After the intro paragraph, include the exact text: <!-- more --> on its own line. "
                           "Then write 2-3 sections with headers and a conclusion. "
@@ -84,23 +98,38 @@ jobs:
                   title = line.lstrip("# ").strip()
                   break
 
-          # Remove the H1 line from body since front matter title handles it
+          # Extract the post-specific tags (fall back to defaults if missing)
+          tags = []
+          for line in raw_content.splitlines():
+              if line.lower().startswith("tags:"):
+                  tags = [t.strip().lower() for t in line.split(":", 1)[1].split(",") if t.strip()]
+                  break
+          if not tags:
+              tags = ["technical writing", "developer enablement"]
+
+          # Stop if Claude still repeated an existing title
+          if title.lower() in (t.lower() for t in existing_titles):
+              raise SystemExit(f"Duplicate title generated: {title}. Re-run the workflow.")
+
+          # Remove the H1 and Tags lines from body since front matter handles them
           generated_content = "\n".join(
               line for line in raw_content.splitlines()
-              if not line.startswith("# ")
+              if not line.startswith("# ") and not line.lower().startswith("tags:")
           ).strip()
+
+          # Escape double quotes so the YAML title stays valid
+          safe_title = title.replace('"', '\\"')
 
           # Build the YAML front matter for MkDocs Material blog plugin
           front_matter = "---\n"
-          front_matter += f"title: \"{title}\"\n"
+          front_matter += f"title: \"{safe_title}\"\n"
           front_matter += "date:\n"
           front_matter += f"  created: {today}\n"
           front_matter += "categories:\n"
           front_matter += "  - AI\n"
           front_matter += "tags:\n"
-          front_matter += "  - ai agents\n"
-          front_matter += "  - technical writing\n"
-          front_matter += "  - developer enablement\n"
+          for tag in tags:
+              front_matter += f"  - {tag}\n"
           front_matter += "---\n"
 
           # Add an admonition to indicate the post was AI-generated and reviewed
