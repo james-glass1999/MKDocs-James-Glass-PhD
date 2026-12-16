@@ -1,6 +1,6 @@
 # Contact
 
-I'm open to **Business Analyst** roles in Barcelona (hybrid) or remote. Send me a message and I'll reply within a couple of working days.
+I'm open to **Business Analyst** roles in Barcelona (on-site or hybrid) or remote. Send me a message and I'll reply within a couple of working days.
 
 <form class="contact-form" id="contact-form" action="https://formspree.io/f/xyejjaql" method="POST">
   <label for="cf-name">Name</label>
