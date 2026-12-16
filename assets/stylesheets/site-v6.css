@@ -110,3 +110,9 @@ figure figcaption {
 .form-status { font-size: 0.8rem; margin: 0.5rem 0 0; }
 .form-status.ok { color: #2e7d32; }
 .form-status.err { color: #c62828; }
+
+/* Alternating shaded sections on the home page */
+.md-typeset .band { background: var(--md-default-fg-color--lightest); border-radius: 12px; padding: 0.4rem 1.6rem 1.6rem; margin: 2rem 0; }
+.md-typeset .band .eyebrow { margin-top: 1.4rem; }
+.md-typeset .band .grid.cards > ul > li, .md-typeset .band .quote-card, .md-typeset .band .stat { background: var(--md-default-bg-color); }
+@media (max-width: 700px) { .md-typeset .band { padding: 0.2rem 1rem 1.2rem; margin: 1.5rem -0.4rem; } }
