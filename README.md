@@ -1,137 +1,71 @@
-# Technical Portfolio & Documentation Site  
-A professional MkDocs-powered portfolio showcasing technical writing, developer enablement, API documentation, and engineering work.
+# James Glass, PhD: Business Analyst Portfolio
 
-Welcome to the source repository for **my public portfolio website**, built using **MkDocs**.  
-The site brings together my work as a **Senior Technical Writer**, **Developer Enablement Specialist**, and **AI-Driven Documentation advocate**. It serves as a central home for my experience, writing, coding projects, research, and examples of documentation systems in practice.
+Source for **[jamesglassphd.com](https://jamesglassphd.com)**, my portfolio as a Business Analyst (IIBA ECBA) with 8 years in technical writing and documentation at King (Activision Blizzard).
 
-**Live Website:**  
-https://jamesglassphd.com
+The site is itself a working example of docs-as-code: written in Markdown, built with MkDocs Material, checked and deployed automatically by GitHub Actions.
 
----
+## What's on the site
 
-## What This Site Contains
+| Section | What it covers |
+|---|---|
+| **Home** | Who I am, results at King, where I can help, featured case studies, recommendations |
+| **Case Studies** | Moving King's 1,300-page engine docs off Confluence · ArriveBCN (in progress) · AI publishing pipeline |
+| **Business Analysis** | BABOK techniques applied to a real startup: stakeholder analysis, process modelling, risk and requirements, user stories |
+| **Work Samples** | API references, Unity onboarding docs, SQL, Looker Studio dashboards, diagrams, client writing |
+| **Experience** | Career history, recommendations, training, education |
+| **Contact** | Contact form (Formspree), email, LinkedIn, CV download |
 
-The website is structured as a full documentation system, featuring:
+## How it's built
 
-### **🏠 Home**
-An overview of my background, philosophy, and professional pillars:
-- Technical Writing & Docs-as-Code  
-- Developer Relations & Enablement  
-- Knowledge Management & Documentation Strategy  
+- **Content:** Markdown in `docs/`, site structure and theme settings in `mkdocs.yml`
+- **Theme:** [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) with custom styles (`docs/assets/stylesheets/`) and template overrides (`overrides/`) for the open-to-work banner and link previews
+- **Diagrams:** Mermaid, rendered in the browser
+- **Contact form:** Formspree, sent from the page without a reload (`docs/assets/js/`)
 
-### **💼 Experience**
-My professional journey across developer enablement, documentation leadership, engineering, teaching, and research.
-
-### **📚 Training & Development**
-Professional development, completed courses, and learning tracks.
-
-### **🎓 Education**
-Academic background including my PhD, Master’s degrees, and undergraduate studies.
-
-### **🛠 Examples of Work**
-Selected technical writing samples, engineering outputs, and documentation projects.
-
-### **📡 API Example**
-A complete API documentation project, including:
-- `openapi.yaml`  
-- Express.js implementation  
-- cURL examples  
-- Project structure  
-- Code samples & screenshots  
-
-### **📐 Diagrams**
-Architecture diagrams, workflows, systems thinking models, documentation strategy layouts, and visual explanations.
-
-### **📊 Dashboard**
-Interactive examples of dashboard design and analytics views.
-
-### **📜 References**
-Notes, quotes, and reference material that inform my work.
-
----
-
-## Repository Structure
-
-```plaintext
-docs/
-  api-example/
-  assets/
-  courses/
-  dashboard/
-  education/
-  examples/
-  references/
-  about.md
-  diagrams.md
-  experience.md
-  index.md
-mkdocs.yml
-CNAME
-README.md
+## Repository structure
 
 ```
+docs/
+  index.md               Home page
+  case-studies/          Case studies
+  business-analysis/     BA artifacts (Lirafin)
+  work-samples/          Work samples overview
+  api-examples/          API reference samples
+  game-docs-example/     Unity onboarding docs sample
+  sql-examples/          SQL samples
+  dashboard/             Looker Studio dashboards
+  examples/              Client writing
+  background/            Experience, education, training
+  references/            Recommendations
+  contact.md             Contact page and form
+  blog/                  Archived blog posts (not published)
+  assets/                Images, CV, styles, scripts
+  CNAME                  Custom domain
+overrides/               Theme template overrides
+mkdocs.yml               Site configuration and navigation
+.github/workflows/       Build, deploy and blog automation
+```
 
-All content is written in Markdown and compiled using MkDocs into a clean, searchable documentation site.
+## Automation
 
----
+| Workflow | What it does |
+|---|---|
+| `ci.yml` | On every push to `main`: builds the site in **strict mode** (any broken link or missing page stops the deploy), then publishes it to GitHub Pages |
+| `ai-blog.yml` | Drafts a blog post with the Claude API. **Paused:** runs only when started by hand. See the [AI publishing pipeline case study](https://jamesglassphd.com/case-studies/ai-publishing-pipeline/) |
 
-## Working With the Site Locally
+## Run it locally
 
-###  Install MkDocs Material (optional)
 ```bash
 pip install mkdocs-material
-```
-
-### Run the local development server
-```bash
 mkdocs serve
 ```
 
-### Site avialble
-```bash
-http://127.0.0.1:8000
-```
+Then open http://127.0.0.1:8000.
 
-## Custom Domain Setup (Optional)
+## Domain
 
-This website is deployed using **GitHub Pages** and configured to use a custom domain: jamesglassphd.com (previously thewritingtimes.blog)
+The site is served at `jamesglassphd.com` through GitHub Pages, set by `docs/CNAME` and the `cname` setting in `ci.yml`. The previous domain, `thewritingtimes.blog`, redirects to it.
 
-### `CNAME`
-To use your own domain instead of the default GitHub Pages URL, follow these steps:
+## Contact
 
-1. **Create a `CNAME` file** in the root of the repository  
-The file should contain only your domain name, for example: jamesglassphd.com
-
-
-2. **Update DNS settings** with your domain provider  
-Add the following DNS records:
-- **A records** → point to GitHub Pages IPs:  
-  ```
-  185.199.108.153
-  185.199.109.153
-  185.199.110.153
-  185.199.111.153
-  ```
-- **CNAME record** (if using a subdomain) → point to:  
-  ```
-  james-glass1999.github.io
-  ```
-
-3. **Enable GitHub Pages** in the repository settings  
-- Go to Settings → Pages
-- Select main as the source
-- GitHub automatically detects and applies the CNAME file
-
-Once this is set up, your MkDocs site will deploy correctly to your custom domain.
-
-## Deploying With GitHub Pages
-This site is deployed via GitHub Pages.
-
-**To deploy:**
-- Push changes to the default branch (e.g., main)
-- GitHub Pages automatically builds and deploys the site
-- MkDocs generates static HTML files that GitHub serves publicly.
-
-
-
-
+[jamesglassphd.com/contact](https://jamesglassphd.com/contact/) · [LinkedIn](https://www.linkedin.com/in/jamesglassphd)
