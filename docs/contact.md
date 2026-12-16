@@ -25,7 +25,7 @@ I'm open to **Business Analyst** roles in Barcelona (on-site or hybrid) or remot
   <textarea id="cf-message" name="message" rows="6" required></textarea>
 
   <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-  <input type="hidden" name="_subject" value="New message from thewritingtimes.blog">
+  <input type="hidden" name="_subject" value="New message from jamesglassphd.com">
 
   <button type="submit" class="md-button md-button--primary">Send message</button>
   <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>

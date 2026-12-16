@@ -5,7 +5,7 @@ Welcome to the source repository for **my public portfolio website**, built usin
 The site brings together my work as a **Senior Technical Writer**, **Developer Enablement Specialist**, and **AI-Driven Documentation advocate**. It serves as a central home for my experience, writing, coding projects, research, and examples of documentation systems in practice.
 
 **Live Website:**  
-https://thewritingtimes.blog
+https://jamesglassphd.com
 
 ---
 
@@ -94,13 +94,13 @@ http://127.0.0.1:8000
 
 ## Custom Domain Setup (Optional)
 
-This website is deployed using **GitHub Pages** and configured to use a custom domain: thewritingtimes.blog
+This website is deployed using **GitHub Pages** and configured to use a custom domain: jamesglassphd.com (previously thewritingtimes.blog)
 
 ### `CNAME`
 To use your own domain instead of the default GitHub Pages URL, follow these steps:
 
 1. **Create a `CNAME` file** in the root of the repository  
-The file should contain only your domain name, for example: thewritingtimes.blog
+The file should contain only your domain name, for example: jamesglassphd.com
 
 
 2. **Update DNS settings** with your domain provider  
