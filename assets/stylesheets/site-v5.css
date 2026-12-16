@@ -70,9 +70,16 @@ figure figcaption {
 .hero-quote { border-left: 3px solid var(--md-accent-fg-color); padding: 0.2rem 0 0.2rem 0.9rem; margin: 1rem 0; font-style: italic; opacity: 0.9; }
 .hero-quote span { display: block; font-style: normal; font-size: 0.75rem; margin-top: 0.3rem; opacity: 0.8; }
 
-/* Employer strip */
-.logo-strip { text-align: center; font-size: 0.8rem; letter-spacing: 0.02em; opacity: 0.75; margin: 0.5rem 0 0; }
-.logo-strip strong { opacity: 1; }
+/* Employer strip: shaded box with a badge per company */
+.logo-strip { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0.5rem 0.6rem;
+  background: var(--md-default-fg-color--lightest); border-radius: 10px; padding: 0.9rem 1rem; margin: 1.4rem 0 0; }
+.logo-strip .ls-label { text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.6rem; font-weight: 700; opacity: 0.65; }
+.logo-strip .chip { background: var(--md-default-bg-color); border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 999px; padding: 0.3rem 0.85rem; font-weight: 700; font-size: 0.78rem; color: var(--md-primary-fg-color);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.06); }
+[data-md-color-scheme="slate"] .logo-strip .chip { color: #e6ecf5; }
+.logo-strip .ls-sep { width: 1px; height: 1.3rem; background: var(--md-default-fg-color--lighter); margin: 0 0.4rem; }
+@media (max-width: 700px) { .logo-strip .ls-sep { flex-basis: 100%; height: 0; margin: 0; } }
 
 /* Small section label above headings */
 .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.65rem; font-weight: 700; color: var(--md-accent-fg-color); margin-bottom: -0.6rem; margin-top: 2rem; }
