@@ -69,6 +69,8 @@ markdown_extensions:
   - md_in_html
   - tables
   - pymdownx.details
+  - pymdownx.tasklist:
+      custom_checkbox: true
 
 exclude_docs: |
   blog/
@@ -79,6 +81,7 @@ nav:
   - Case Studies:
       - Overview: case-studies/index.md
       - Moving King's Docs off Confluence: case-studies/docs-platform-migration.md
+      - ArriveBCN (in progress): case-studies/arrivebcn.md
       - AI Publishing Pipeline: case-studies/ai-publishing-pipeline.md
 
   - Business Analysis:

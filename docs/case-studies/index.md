@@ -2,7 +2,7 @@
 
 Short write-ups of real projects: the problem, what I did, and the result.
 
-<div class="grid cards" markdown>
+<div class="grid cards two-col" markdown>
 
 -   **Moving King's engine docs off Confluence**
 
@@ -19,6 +19,14 @@ Short write-ups of real projects: the problem, what I did, and the result.
     Stakeholder analysis, process modelling, risk and requirements, and user stories for an early-stage AI fintech.
 
     [:octicons-arrow-right-24: Read](../business-analysis/index.md)
+
+-   **ArriveBCN** · *in progress*
+
+    ---
+
+    A bilingual paperwork guide for people moving to Barcelona: a decision-model planner, 42 official sources traced to guides, and daily change monitoring.
+
+    [:octicons-arrow-right-24: Read](arrivebcn.md)
 
 -   **AI publishing pipeline**
 

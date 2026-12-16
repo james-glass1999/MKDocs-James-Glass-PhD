@@ -1,0 +1,55 @@
+# ArriveBCN: A Paperwork Guide for People Moving to Barcelona
+
+!!! info "In progress"
+    ArriveBCN is live at [arrivebcn.com](https://arrivebcn.com). I'm now working through the formal BA artifacts for it; this page is updated as each one is done.
+
+**Role:** Founder, analyst and builder (my own project) · **Tools:** MkDocs Material, GitHub Actions, Python · **BA techniques:** decision modelling, requirements traceability, change and impact monitoring, feedback loops
+
+## The problem
+
+Moving to Barcelona means a chain of procedures (NIE, padrón, TIE, social security, health card, tax) with dependencies between them. Official information is spread across city, regional and national websites, often out of date, and rarely says what order to do things in. Newcomers end up relying on forums and paid agencies.
+
+## What I built
+
+A free, bilingual (English and Spanish) guide with 20 guides, from the NIE and padrón to tax, renting, driving licences and starting a business, plus a planner that tells each person what they need and in what order.
+
+## BA techniques behind it
+
+### Decision modelling: the planner
+
+Different newcomers need different procedures. I modelled the rules as a decision tree: the [planner](https://arrivebcn.com/planner/) asks 4 questions and returns a personal checklist, in order, with what to bring. It covers EU and non-EU citizens who will work, freelance, study or live on their own means, plus people who only need an NIE. Cases outside that scope are routed to a separate "Other situations" page instead of being forced into the model.
+
+### Requirements traceability: every step has a source
+
+Every step in every guide links to the official page it comes from and shows when it was last checked. Behind the scenes, a source register maps **42 official pages** to the guide that depends on each one, so any rule can be traced back to where it came from.
+
+### Change and impact monitoring
+
+Official pages change without notice. A workflow runs every morning:
+
+```mermaid
+flowchart LR
+  A[Daily check] --> B[Download each of the<br/>42 official pages]
+  B --> C{Text changed since<br/>last snapshot?}
+  C -- No --> D[Nothing to do]
+  C -- Yes --> E[Save new snapshot<br/>with dated history]
+  E --> F[Open an issue: what changed<br/>and which guide is affected]
+  B --> G{Unreachable<br/>3 days running?}
+  G -- Yes --> H[Open an issue to<br/>check the source]
+```
+
+This turns "is our guide still right?" from a guess into a work queue: each change arrives with the exact lines added and removed and the guide that needs reviewing. A second daily check catches broken links.
+
+### Feedback loop
+
+Readers can report a mistake, a broken link or a situation the guides don't cover. Reports feed directly into guide updates.
+
+## Next: the formal BA artifacts
+
+- [ ] Stakeholder map: newcomers, employers, gestorías, official services
+- [ ] User personas for the main newcomer types
+- [ ] As-is journey map of a typical arrival, with pain points
+- [ ] MoSCoW-prioritised backlog for the next features and cities
+- [ ] KPIs: what success looks like and how it's measured
+
+[Visit arrivebcn.com](https://arrivebcn.com){ .md-button .md-button--primary }
