@@ -29,7 +29,7 @@ At King I did business analysis under a documentation title: I built the case fo
 
 </div>
 
-<p class="logo-strip">Experience at <strong>King (Activision Blizzard)</strong> · <strong>Citibank International</strong> · <strong>Trace Software</strong> &nbsp;|&nbsp; Certified by <strong>IIBA</strong></p>
+<div class="logo-strip"><span class="ls-label">Experience at</span><span class="chip">King (Activision Blizzard)</span><span class="chip">Citibank International</span><span class="chip">Trace Software</span><span class="ls-sep"></span><span class="ls-label">Certified by</span><span class="chip">IIBA</span></div>
 
 ---
 
