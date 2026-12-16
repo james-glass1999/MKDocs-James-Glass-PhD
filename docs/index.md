@@ -61,7 +61,7 @@ At King I did business analysis under a documentation title: I built the case fo
 
 </div>
 
----
+<div class="band" markdown>
 
 <p class="eyebrow">Where I can help</p>
 
@@ -95,7 +95,7 @@ At King I did business analysis under a documentation title: I built the case fo
 
 </div>
 
----
+</div>
 
 <p class="eyebrow">Case studies</p>
 
@@ -153,7 +153,7 @@ At King I did business analysis under a documentation title: I built the case fo
 
 </div>
 
----
+<div class="band" markdown>
 
 <p class="eyebrow">In their words</p>
 
@@ -183,7 +183,7 @@ At King I did business analysis under a documentation title: I built the case fo
 
 <p class="footnote-small">Excerpts from LinkedIn recommendations. <a href="references/quotes/">Read them in full</a>.</p>
 
----
+</div>
 
 <p class="eyebrow">Toolkit</p>
 
