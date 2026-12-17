@@ -79,6 +79,8 @@ exclude_docs: |
 nav:
   - Home: index.md
 
+  - How I Work: how-i-work.md
+
   - Case Studies:
       - Overview: case-studies/index.md
       - Moving King's Docs off Confluence: case-studies/docs-platform-migration.md
@@ -136,7 +138,7 @@ extra:
       link: https://www.linkedin.com/in/jamesglassphd
 
 extra_css:
-  - assets/stylesheets/site-v9.css
+  - assets/stylesheets/site-v10.css
 
 extra_javascript:
   - assets/js/contact-v2.js

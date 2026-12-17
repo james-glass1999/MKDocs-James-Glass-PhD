@@ -141,3 +141,16 @@ figure figcaption {
 
 /* Figure captions under diagrams */
 .md-typeset .fig-caption { font-size: 0.75rem; text-align: center; opacity: 0.85; margin-top: -0.4rem; }
+
+/* How I work: step strip */
+.md-typeset .hiw-strip { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0.5rem; margin: 1.2rem 0 0.6rem; }
+.md-typeset .hiw-step { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0.8rem 0.4rem;
+  border: 1px solid var(--md-default-fg-color--lightest); border-radius: 10px; background: var(--md-default-fg-color--lightest);
+  color: var(--md-default-fg-color); text-decoration: none; position: relative; transition: transform .15s; }
+.md-typeset .hiw-step:hover { transform: translateY(-2px); border-color: var(--md-accent-fg-color); }
+.md-typeset .hiw-num { width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--md-primary-fg-color); color: #fff;
+  display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.8rem; margin-bottom: 0.4rem; }
+[data-md-color-scheme="slate"] .md-typeset .hiw-num { background: #ffb74d; color: #142a4a; }
+.md-typeset .hiw-name { font-weight: 700; font-size: 0.8rem; }
+.md-typeset .hiw-sub { font-size: 0.65rem; opacity: 0.75; line-height: 1.3; margin-top: 0.15rem; }
+@media (max-width: 900px) { .md-typeset .hiw-strip { grid-template-columns: repeat(3, 1fr); } }

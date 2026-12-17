@@ -95,6 +95,8 @@ At King I did business analysis under a documentation title: I built the case fo
 
 </div>
 
+[:octicons-arrow-right-24: See how I work, step by step](how-i-work.md)
+
 </div>
 
 <p class="eyebrow">Case studies</p>
