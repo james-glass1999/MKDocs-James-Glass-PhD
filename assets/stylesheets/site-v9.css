@@ -138,3 +138,6 @@ figure figcaption {
 [data-md-color-scheme="slate"] .md-typeset h1 { color: #e6ecf5; }
 .md-typeset h2 { font-weight: 700; border-bottom: 2px solid var(--md-accent-fg-color--transparent); padding-bottom: 0.25em; }
 .md-typeset h3 { font-weight: 700; }
+
+/* Figure captions under diagrams */
+.md-typeset .fig-caption { font-size: 0.75rem; text-align: center; opacity: 0.85; margin-top: -0.4rem; }
