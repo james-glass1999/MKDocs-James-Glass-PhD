@@ -1,5 +1,8 @@
 # Applying BABOK to Real Businesses
 
+!!! tip "Also in this section"
+    [ArriveBCN planner: functional specification](arrivebcn-functional-spec.md), with user stories, acceptance criteria, a decision table and a traceability matrix.
+
 !!! success "IIBA ECBA certified (2026)"
     Formal BA training in requirements, process modelling, stakeholder analysis and risk, applied below to a real company.
 

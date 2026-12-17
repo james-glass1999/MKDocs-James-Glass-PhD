@@ -1,7 +1,7 @@
 # ArriveBCN: A Paperwork Guide for People Moving to Barcelona
 
 !!! info "In progress"
-    ArriveBCN is live at [arrivebcn.com](https://arrivebcn.com). I'm now working through the formal BA artifacts for it; this page is updated as each one is done.
+    ArriveBCN is live at [arrivebcn.com](https://arrivebcn.com). I'm now working through the formal BA artifacts for it, starting with a functional specification of the planner; this page is updated as each one is done.
 
 **Role:** Founder, analyst and builder (my own project) · **Tools:** MkDocs Material, GitHub Actions, Python · **BA techniques:** decision modelling, requirements traceability, change and impact monitoring, feedback loops
 
@@ -44,8 +44,9 @@ This turns "is our guide still right?" from a guess into a work queue: each chan
 
 Readers can report a mistake, a broken link or a situation the guides don't cover. Reports feed directly into guide updates.
 
-## Next: the formal BA artifacts
+## BA artifacts
 
+- [x] [Functional specification for the planner](../business-analysis/arrivebcn-functional-spec.md): user stories with acceptance criteria, business rules, a 17-rule decision table, requirements and a traceability matrix
 - [ ] Stakeholder map: newcomers, employers, gestorías, official services
 - [ ] User personas for the main newcomer types
 - [ ] As-is journey map of a typical arrival, with pain points

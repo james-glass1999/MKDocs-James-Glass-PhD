@@ -86,11 +86,14 @@ nav:
       - AI Publishing Pipeline: case-studies/ai-publishing-pipeline.md
 
   - Business Analysis:
-      - Overview: business-analysis/index.md
-      - Stakeholder Analysis: business-analysis/stakeholder-analysis.md
-      - Process Modeling: business-analysis/process-modeling.md
-      - Risk & Requirements: business-analysis/risk-and-requirements.md
-      - User Stories & Use Cases: business-analysis/user-stories-and-use-cases.md
+      - Lirafin:
+          - Overview: business-analysis/index.md
+          - Stakeholder Analysis: business-analysis/stakeholder-analysis.md
+          - Process Modeling: business-analysis/process-modeling.md
+          - Risk & Requirements: business-analysis/risk-and-requirements.md
+          - User Stories & Use Cases: business-analysis/user-stories-and-use-cases.md
+      - ArriveBCN:
+          - Functional Specification: business-analysis/arrivebcn-functional-spec.md
 
   - Work Samples:
       - Overview: work-samples/index.md

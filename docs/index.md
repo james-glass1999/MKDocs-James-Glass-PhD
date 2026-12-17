@@ -135,9 +135,9 @@ At King I did business analysis under a documentation title: I built the case fo
 
     A planner built as a decision model, 42 official sources traced to the guides that use them, and daily checks for rule changes.
 
-    <span class="result">Live at arrivebcn.com, in English and Spanish</span>
+    <span class="result">Live at arrivebcn.com, in English and Spanish, with a full functional spec</span>
 
-    [:octicons-arrow-right-24: Read the case study](case-studies/arrivebcn.md)
+    [:octicons-arrow-right-24: Read the case study](case-studies/arrivebcn.md) · [Functional spec](business-analysis/arrivebcn-functional-spec.md)
 
 -   **Automation · Personal project**
 
