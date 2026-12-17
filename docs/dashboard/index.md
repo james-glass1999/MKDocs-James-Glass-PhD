@@ -1,8 +1,10 @@
-# Dashboards
+# BI Dashboards
 
-Welcome to the **Dashboard** section — a collection of interactive analytics reports built with Google Looker Studio.
+Interactive analytics reports built with **Google Looker Studio**, showing how I turn raw data into views that support decisions.
 
-Use the links below to explore different examples:
+| Dashboard | What it answers |
+|---|---|
+| [Sales Analytics](dashboard-example-one.md) | How are revenue, products and regions performing, and what's the monthly trend? |
+| [HR Analytics](dashboard-example-two.md) | What do headcount, hiring, pay and performance look like across departments? |
 
-- [Dashboard Example One](dashboard-example-one.md)
-- [Dashboard Example Two](dashboard-example-two.md)
+At King I used the same approach with CSAT, survey and support-ticket data to track documentation KPIs and stakeholder satisfaction.

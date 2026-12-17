@@ -1,5 +1,7 @@
+# Unity Onboarding Docs
+
 !!! note "Portfolio example"
-    This is a sample documentation set created to demonstrate onboarding and developer enablement practices.# Unity Documentation Example
+    This is a sample documentation set created to demonstrate onboarding and developer enablement practices.
 
 This section demonstrates how I design onboarding-focused documentation for a Unity-based project.
 

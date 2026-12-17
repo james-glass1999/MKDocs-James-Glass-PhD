@@ -55,7 +55,10 @@
 
 ## Education
 
-- **PhD, Communications** · **Master's, Social Communications** — Universitat Pompeu Fabra, Barcelona ([PhD](phd.md))
+[More on my education](education.md)
+
+
+- **PhD, Communications** · **Master's, Social Communications** — Universitat Pompeu Fabra, Barcelona
 - **BSc, Mechatronics Engineering** · **BA, Screen Practice** — University of Paisley, Scotland
 
 ## Languages

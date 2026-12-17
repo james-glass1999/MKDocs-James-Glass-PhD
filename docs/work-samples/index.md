@@ -2,18 +2,25 @@
 
 Supporting skills behind my BA work: technical documentation, data and client writing.
 
-## Developer documentation
+## Developer docs
 How I document systems for developers.
 
 - [Online Order API](../api-examples/online-order-api.md): REST API reference built from an OpenAPI spec
 - [Pulse API Reference](../api-examples/pulse-api-reference.md)
-- [Unity onboarding docs](../game-docs-example/index.md): a sample onboarding set showing how I structure developer enablement
+- [Unity onboarding docs](../game-docs-example/overview.md): a sample onboarding path for new developers
 
-## Data and analytics
-Querying and visualising data to back decisions with evidence.
+## SQL examples
+Querying data to answer business questions.
 
-- SQL: [New York Restaurants](../sql-examples/new-york-restaurants.md) · [SQLite](../sql-examples/sqlite.md) · [Trends in Startups](../sql-examples/trends-in-startups.md)
-- [Looker Studio dashboards](../dashboard/index.md)
+- [New York Restaurants](../sql-examples/new-york-restaurants.md)
+- [SQLite](../sql-examples/sqlite.md)
+- [Trends in Startups](../sql-examples/trends-in-startups.md)
+
+## BI dashboards
+Interactive Looker Studio reports that turn data into decisions.
+
+- [Sales Analytics](../dashboard/dashboard-example-one.md): revenue, products, regions and monthly trends
+- [HR Analytics](../dashboard/dashboard-example-two.md): headcount, hiring, pay and performance
 
 ## Diagrams
 - [Flowcharts, sequence diagrams and more](../diagrams.md): visual models of systems and processes

@@ -17,6 +17,7 @@ theme:
     - navigation.indexes
     - toc.follow
     - navigation.expand
+    - navigation.sections
     - navigation.path
     - search.share
     - search.highlight
@@ -96,24 +97,17 @@ nav:
       - Developer Docs:
           - Online Order API: api-examples/online-order-api.md
           - Pulse API Reference: api-examples/pulse-api-reference.md
-          - Unity Onboarding Docs:
-              - Overview: game-docs-example/index.md
-              - Onboarding Overview: game-docs-example/onboarding/onboarding-overview.md
-              - New Starter Guide: game-docs-example/onboarding/new-starter-guide.md
-              - First Week Checklist: game-docs-example/onboarding/first-week-checklist.md
-              - Project Tour: game-docs-example/onboarding/project-tour.md
-              - GameObjects and Components: game-docs-example/core/gameobjects-and-components.md
-              - Installation: game-docs-example/getting-started/installation.md
-              - Project Setup: game-docs-example/getting-started/project-setup.md
-              - First Scene: game-docs-example/getting-started/first-scene.md
-      - Data & Analytics:
-          - New York Restaurants (SQL): sql-examples/new-york-restaurants.md
+          - Unity Onboarding Docs: game-docs-example/overview.md
+      - SQL Examples:
+          - New York Restaurants: sql-examples/new-york-restaurants.md
           - SQLite: sql-examples/sqlite.md
-          - Trends in Startups (SQL): sql-examples/trends-in-startups.md
-          - Dashboards: dashboard/index.md
-          - Dashboard Example One: dashboard/dashboard-example-one.md
-          - Dashboard Example Two: dashboard/dashboard-example-two.md
-      - Diagrams: diagrams.md
+          - Trends in Startups: sql-examples/trends-in-startups.md
+      - BI Dashboards:
+          - Overview: dashboard/index.md
+          - Sales Analytics: dashboard/dashboard-example-one.md
+          - HR Analytics: dashboard/dashboard-example-two.md
+      - Diagrams:
+          - Flowcharts & Sequence Diagrams: diagrams.md
       - Client Writing:
           - Overview: examples/index.md
           - CAD Trends: examples/cad-trends.md
@@ -124,17 +118,12 @@ nav:
           - NIE Numbers in Spain: examples/rdb-abogados:-nie-number.md
 
   - Experience:
-      - Experience: background/experience.md
-      - Recommendations: references/quotes.md
-      - Training and Development: background/training-and-development.md
-      - PhD: background/phd.md
-      - Masters:
-          - Demographics and Twitter Usage: background/masters/demographics-and-twitter-usage.md
-          - Google Glass: background/masters/google-glass.md
-          - Paris Terror Attacks: background/masters/paris-terror-attacks.md
-          - Thematic Analysis of Input Database: background/masters/thematic-analysis-of-input-database.md
-      - BSc Mechatronics: background/bsc-mechatronics.md
-      - BSc Screen Practice: background/bsc-screen-practice.md
+      - Career:
+          - Experience: background/experience.md
+          - Recommendations: references/quotes.md
+      - Education & Training:
+          - Education: background/education.md
+          - Training and Development: background/training-and-development.md
 
   - Contact: contact.md
 
@@ -144,7 +133,7 @@ extra:
       link: https://www.linkedin.com/in/jamesglassphd
 
 extra_css:
-  - assets/stylesheets/site-v6.css
+  - assets/stylesheets/site-v8.css
 
 extra_javascript:
   - assets/js/contact-v2.js
