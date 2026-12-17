@@ -1,242 +1,145 @@
-!!! note ""
-    Technical writers who understand data are better positioned to document the systems that produce it. The examples in this section demonstrate a working knowledge of SQL — from querying relational datasets to surfacing trends through structured analysis. These pieces are intended to show how data literacy can inform documentation strategy, support evidence-based decision making, and enable more meaningful collaboration with engineering and analytics teams.
+# Restaurant Search: Turning User Questions into SQL and Requirements
 
-# New York Restaurants — SQL Analysis Project
+**Scenario:** a food delivery app is adding search filters to its New York restaurant listings. The product team wants to know which questions users ask, whether the data can answer them, and what rules the filters need.
 
-## Introduction
+**Data:** a table called `nomnom` with each restaurant's name, neighbourhood, cuisine, review score, price ($ to $$$$) and health grade. (Practice dataset.)
 
-This project demonstrates the use of SQL to explore and analyse a fictional dataset of New York City restaurants. Using a series of structured queries, I examined the data, filtered restaurants based on different criteria, ranked results, and transformed numeric values into meaningful categories.
-
-The aim of this project is to showcase practical SQL skills commonly used in data analysis and real-world problem solving.
+**My role:** turn user questions into queries, check the data supports each one, and capture the business rules and data issues the filters will need.
 
 ---
 
-## Project Overview
+## The business questions
 
-The dataset is stored in a table called `nomnom`, which contains information about restaurant names, locations, cuisines, review scores, pricing, and health grades.
-
-Throughout this analysis, I used SQL to:
-
-- Explore the structure of the dataset  
-- Identify patterns and categories within the data  
-- Filter results based on realistic scenarios  
-- Rank and classify restaurants using conditional logic  
-
----
-
-## Exploring the Data
-### Column Names
-
-The dataset includes the following fields:
-
-- 'name'
-- 'neighborhood'
-- 'cuisine'
-- 'review'
-- 'price'
-- 'health'
+| # | User question | SQL technique |
+|---|---|---|
+| Q1 | What areas and cuisines can I filter by? | `DISTINCT` |
+| Q2 | Show me Chinese restaurants | `WHERE` (category) |
+| Q3 | Only show well-reviewed places | `WHERE` (number) |
+| Q4 | I want an upmarket Italian dinner | `AND`, `LIKE` |
+| Q5 | I only remember part of the name | `LIKE` with wildcards |
+| Q6 | Who delivers to my area? | `OR` / `IN` |
+| Q7 | Which places have no health grade yet? | `IS NULL` |
+| Q8 | What are the top 10? | `ORDER BY`, `LIMIT` |
+| Q9 | Describe ratings in words, not numbers | `CASE` |
 
 ---
 
-### Distinct Neighborhoods
+## Q1. What can users filter by?
 
-To identify which neighborhoods are represented in the dataset, I queried the unique values in the `neighborhood` column:
+Before designing filters, check which values actually exist.
 
 ```sql
-SELECT DISTINCT neighborhood
-FROM nomnom;
-``` 
+SELECT DISTINCT neighborhood FROM nomnom;
+SELECT DISTINCT cuisine FROM nomnom;
+```
 
----
+**What it tells the team:** 6 neighbourhoods (Brooklyn, Midtown, Chinatown, Uptown, Queens, Downtown) and 13 cuisines. That's a manageable list, so both work as **fixed dropdowns** built from the data, not free-text fields.
 
-**Neighborhoods identified:**
-- Brooklyn
-- Midtown
-- Chinatown
-- Uptown
-- Queens
-- Downtown
-
----
-
-### Distinct Cuisine Types
-
-To understand the range of cuisines available, I queried the distinct cuisine values:
-
-```sql
-SELECT DISTINCT cuisine
-FROM nomnom;
-``` 
-
----
-
-### Cuisine types included:
-- Steak
-- Korean
-- Chinese
-- Pizza
-- Ethiopian
-- Vegetarian
-- Italian
-- Japanese
-- American
-- Mediterranean
-- Indian
-- Soul Food
-- Mexican
-
----
-
-## Filtering Restaurants
-### Chinese Takeout Options
-
-To find all restaurants offering Chinese cuisine:
+## Q2. Filter by cuisine
 
 ```sql
 SELECT *
 FROM nomnom
 WHERE cuisine = 'Chinese';
-``` 
+```
 
-This query filters the dataset using a categorical condition.
+**What it tells the team:** a single exact-match filter is enough for cuisine, because the values are clean and consistent.
 
----
-
-### Restaurants with High Review Scores
-
-To identify restaurants with review scores of 4 and above:
+## Q3. Filter by rating
 
 ```sql
 SELECT *
 FROM nomnom
 WHERE review >= 4;
-``` 
+```
 
-This demonstrates numeric filtering based on customer ratings.
+**What it tells the team:** "4 and above" is a simple threshold. The open question for the product owner is **which thresholds to offer** (for example 3+, 4+, 4.5+).
 
----
-
-### Italian Restaurants for a Fancy Dinner
-
-To find Italian restaurants priced at exactly three dollar signs:
+## Q4. Upmarket Italian
 
 ```sql
+-- Exactly $$$
 SELECT *
 FROM nomnom
 WHERE cuisine = 'Italian'
   AND price = '$$$';
-``` 
 
-To include Italian restaurants priced at at least three dollar signs:
-
-```sql
+-- $$$ or more
 SELECT *
 FROM nomnom
 WHERE cuisine = 'Italian'
   AND price LIKE '%$$$%';
-``` 
+```
 
-These queries demonstrate the use of logical operators and pattern matching.
+**What it tells the team:** price is stored as text ($, $$, $$$, $$$$), so "$$$ or more" needs pattern matching. That's a sign the data should store price as a **number (1–4)** if users will filter by ranges.
 
----
-
-## Searching with Wildcards
-
-If the name of a restaurant is only partially remembered (for example, containing the word “meatball”), wildcard searching can be used:
+## Q5. Partial name search
 
 ```sql
 SELECT *
 FROM nomnom
 WHERE name LIKE '%meatball%';
-``` 
+```
 
-The % symbol allows flexible pattern matching within text fields.
+**What it tells the team:** name search should match **anywhere in the name**, not just the start.
 
----
-
-## Location-Based Queries
-### Delivery-Friendly Neighborhoods
-
-To find restaurants located in Midtown, Downtown, or Chinatown:
+## Q6. Delivery areas
 
 ```sql
 SELECT *
 FROM nomnom
-WHERE neighborhood = 'Midtown'
-   OR neighborhood = 'Downtown'
-   OR neighborhood = 'Chinatown';
-``` 
+WHERE neighborhood IN ('Midtown', 'Downtown', 'Chinatown');
+```
 
-This query combines multiple conditions using the OR operator.
+**What it tells the team:** a multi-select area filter works directly on the data.
 
----
-
-## Handling Missing Data
-### Restaurants with Pending Health Grades
-
-Some restaurants do not yet have a recorded health grade. These missing values are represented as NULL.
+## Q7. Missing health grades
 
 ```sql
 SELECT *
 FROM nomnom
 WHERE health IS NULL;
-``` 
+```
 
-This query demonstrates how to identify incomplete data.
+**What it tells the team:** some restaurants have **no health grade yet**. The filter design must decide what to show for them: hide them, or show "Grade pending".
 
----
-
-## Ranking Restaurants
-### Top 10 Restaurants by Review Score
-
-To rank restaurants from highest to lowest review score:
+## Q8. Top 10 by rating
 
 ```sql
 SELECT *
 FROM nomnom
-ORDER BY review DESC;
-```  
-
-To limit the results to the top 10 restaurants:
-
-```sql 
-SELECT *
-FROM nomnom
 ORDER BY review DESC
 LIMIT 10;
-```  
+```
 
-This approach is commonly used to identify top-performing entries in a dataset.
+**What it tells the team:** a "Top rated" list is easy, but needs a **tie-break rule** when several restaurants share a score.
 
----
-
-### Transforming Data with CASE Statements
-
-To convert numeric review scores into descriptive categories, I used a CASE statement:
+## Q9. Ratings in plain words
 
 ```sql
 SELECT name,
 CASE
   WHEN review > 4.5 THEN 'Extraordinary'
-  WHEN review > 4 THEN 'Excellent'
-  WHEN review > 3 THEN 'Good'
-  WHEN review > 2 THEN 'Fair'
+  WHEN review > 4   THEN 'Excellent'
+  WHEN review > 3   THEN 'Good'
+  WHEN review > 2   THEN 'Fair'
   ELSE 'Poor'
-END AS Review
+END AS rating_label
 FROM nomnom;
-``` 
+```
 
-This transformation improves readability and makes the data more meaningful to non-technical audiences.
+**What it tells the team:** labels make ratings easier to scan, but the **band boundaries are a business decision**, not a technical one, so they belong in the requirements.
 
 ---
 
-## Skills Demonstrated
-- SQL querying (SELECT, WHERE)
-- Data exploration (DISTINCT)
-- Logical operators (AND, OR)
-- Pattern matching (LIKE)
-- Handling missing values (IS NULL)
-- Sorting and ranking (ORDER BY, LIMIT)
-- Conditional logic (CASE)
+## From analysis to requirements
 
+| Finding | Becomes |
+|---|---|
+| Neighbourhoods and cuisines are short, clean lists | **Requirement:** area and cuisine filters are dropdowns populated from the data |
+| Price is stored as text | **Data change request:** store price as 1–4 so range filters are reliable |
+| Some health grades are missing | **Acceptance criterion:** *Given a restaurant has no health grade, when it appears in results, then it shows "Grade pending"* |
+| Top-rated lists can tie | **Business rule:** define how ties are ordered, for example by health grade, then name (to confirm with the product owner) |
+| Rating labels depend on band boundaries | **Business rule:** document the bands (above 4.5 = Extraordinary, and so on) and get them signed off |
 
+**Skills shown:** `SELECT`, `WHERE`, `DISTINCT`, `AND`/`OR`/`IN`, `LIKE`, `IS NULL`, `ORDER BY`, `LIMIT`, `CASE`, plus turning query results into requirements, business rules and acceptance criteria.

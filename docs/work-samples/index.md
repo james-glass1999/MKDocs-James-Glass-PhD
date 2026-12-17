@@ -10,11 +10,11 @@ How I document systems for developers.
 - [Unity onboarding docs](../game-docs-example/overview.md): a sample onboarding path for new developers
 
 ## SQL examples
-Querying data to answer business questions.
+Each one starts from a stakeholder's question and ends with a recommendation or requirements.
 
-- [New York Restaurants](../sql-examples/new-york-restaurants.md)
-- [SQLite](../sql-examples/sqlite.md)
-- [Trends in Startups](../sql-examples/trends-in-startups.md)
+- [Restaurant Search Requirements](../sql-examples/new-york-restaurants.md): turning user questions into filters, business rules and acceptance criteria
+- [Market Sizing with Census Data](../sql-examples/sqlite.md): shortlisting US states for a product pilot, with real results and their limits
+- [Startup Market Landscape](../sql-examples/trends-in-startups.md): where the value is and how crowded each market is, for an investment team
 
 ## BI dashboards
 Interactive Looker Studio reports that turn data into decisions.

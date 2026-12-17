@@ -1,265 +1,112 @@
-!!! note ""
-    Technical writers who understand data are better positioned to document the systems that produce it. The examples in this section demonstrate a working knowledge of SQL — from querying relational datasets to surfacing trends through structured analysis. These pieces are intended to show how data literacy can inform documentation strategy, support evidence-based decision making, and enable more meaningful collaboration with engineering and analytics teams.
+# Startup Market Landscape: Answering an Investment Team's Questions with SQL
 
-# Trends in Startups
+**Scenario:** an investment team is reviewing a portfolio of well-known startups. Before their planning meeting they want a quick, evidence-based view of the market: how big it is, where the money is, and which categories are crowded.
 
-## How to Analyze Startup Trends Using SQL
+**Data:** a SQLite table called `startups` with each company's name, category, location, funding stage, valuation, amount raised, founding year and employee count. (Practice dataset.)
 
-
-This guide walks you step by step through analyzing startup data using SQL. 
-By the end, you’ll understand how to explore a dataset, use aggregate functions, group data, and extract meaningful business insights.
-
+**My role:** turn the team's questions into queries, summarise what each one tells them, and flag the data issues to resolve before anyone relies on the numbers.
 
 ---
 
+## The business questions
 
-## What You’ll Be Working With
-
-
-You are given a SQLite database containing a table called `startups`. 
-This table represents a portfolio of well-known startups and includes information such as valuation, funding stage, location, and number of employees.
-
-
-Your goal is to ask useful questions of the data and answer them using SQL.
-
+| # | Stakeholder question | SQL technique |
+|---|---|---|
+| Q1 | How many companies are we looking at, and what's their total value? | `COUNT`, `SUM` |
+| Q2 | What's the biggest funding round, overall and at Seed? | `MAX`, `WHERE` |
+| Q3 | How mature is the portfolio? | `MIN` |
+| Q4 | Which categories are valued highest? | `AVG`, `GROUP BY`, `ORDER BY` |
+| Q5 | Which categories are most crowded? | `COUNT`, `GROUP BY`, `HAVING` |
+| Q6 | Where are the large companies based? | `AVG`, `GROUP BY`, `HAVING` |
 
 ---
 
-
-## Step 1: Explore the Data Structure
-
-
-Before doing any analysis, you need to understand what the table looks like.
-
+## Q1. Size of the portfolio
 
 ```sql
-SELECT *
-FROM startups;
+SELECT COUNT(*) FROM startups;
+SELECT SUM(valuation) FROM startups;
+SELECT ROUND(AVG(valuation), 2) FROM startups;
 ```
 
+**What it tells the team:** the headline numbers for the meeting: how many companies, their combined value, and an average to compare each category against.
 
-This query displays all rows and columns, helping you understand what data is available.
-
-
----
-
-
-## Step 2: Count the Number of Startups
-
+## Q2. Biggest funding rounds
 
 ```sql
-SELECT COUNT(*)
-FROM startups;
-```
+SELECT MAX(raised) FROM startups;
 
-
-This query counts the total number of startups in the table.
-
-
----
-
-
-## Step 3: Calculate the Total Market Value
-
-
-```sql
-SELECT SUM(valuation)
-FROM startups;
-```
-
-
-This calculates the combined valuation of all startups in the dataset.
-
-
----
-
-
-## Step 4: Find the Largest Funding Round
-
-
-```sql
-SELECT MAX(raised)
-FROM startups;
-```
-
-
-This returns the highest funding amount raised by any startup.
-
-
----
-
-
-## Step 5: Filter by Startup Stage
-
-
-```sql
 SELECT MAX(raised)
 FROM startups
 WHERE stage = 'Seed';
 ```
 
+**What it tells the team:** the largest round overall, and the largest at Seed stage, which shows how much early-stage companies in this market can raise.
 
-This limits the analysis to Seed-stage startups only.
-
-
----
-
-
-## Step 6: Identify the Oldest Startup
-
+## Q3. How mature is the portfolio?
 
 ```sql
-SELECT MIN(founded)
-FROM startups;
+SELECT MIN(founded) FROM startups;
 ```
 
+**What it tells the team:** the oldest company's founding year, a quick check on whether "startup" still describes the whole list.
 
-This returns the earliest founding year in the dataset.
-
-
----
-
-
-## Step 7: Calculate the Average Valuation
-
+## Q4. Where is the value?
 
 ```sql
-SELECT AVG(valuation)
-FROM startups;
-```
-
-
-This provides a baseline average valuation across all startups.
-
-
----
-
-
-## Step 8: Compare Valuation by Category
-
-
-```sql
-SELECT category, AVG(valuation)
+SELECT category, ROUND(AVG(valuation), 2) AS avg_valuation
 FROM startups
-GROUP BY category;
+GROUP BY category
+ORDER BY avg_valuation DESC;
 ```
 
+**What it tells the team:** categories ranked by average valuation, showing where the market is putting the most value.
 
-This groups startups by category and calculates the average valuation for each.
-
-
----
-
-
-## Step 9: Round Results for Readability
-
+## Q5. Which markets are crowded?
 
 ```sql
-SELECT category, ROUND(AVG(valuation), 2)
-FROM startups
-GROUP BY category;
-```
-
-
-This rounds average valuations to two decimal places.
-
-
----
-
-
-## Step 10: Rank Categories by Valuation
-
-
-```sql
-SELECT category, ROUND(AVG(valuation), 2)
-FROM startups
-GROUP BY 1
-ORDER BY 2 DESC;
-```
-
-
-This sorts categories from highest to lowest average valuation.
-
-
----
-
-
-## Step 11: Identify Competitive Markets
-
-
-```sql
-SELECT category, COUNT(*)
-FROM startups
-GROUP BY category;
-```
-
-
-This shows how many startups exist in each category.
-
-
----
-
-
-## Step 12: Filter Competitive Categories
-
-
-```sql
-SELECT category, COUNT(*)
+SELECT category, COUNT(*) AS companies
 FROM startups
 GROUP BY category
 HAVING COUNT(*) > 3
-ORDER BY 2 DESC;
+ORDER BY companies DESC;
 ```
 
+**What it tells the team:** categories with more than three companies. Combined with Q4, this separates **high-value, crowded markets** from **high-value, open ones**, which is the comparison the team actually needs.
 
-This keeps only categories with more than three startups.
-
-
----
-
-
-## Step 13: Analyze Startup Size by Location
-
+## Q6. Where are the large companies?
 
 ```sql
-SELECT location, AVG(employees)
-FROM startups
-GROUP BY location;
-```
-
-
-This calculates average startup size by location.
-
-
----
-
-
-## Step 14: Focus on Large Startup Hubs
-
-
-```sql
-SELECT location, AVG(employees)
+SELECT location, ROUND(AVG(employees)) AS avg_employees
 FROM startups
 GROUP BY location
 HAVING AVG(employees) > 500;
 ```
 
-
-This highlights locations with large average team sizes.
-
+**What it tells the team:** locations where the average company has more than 500 staff, a sign of mature hubs with a deeper talent pool.
 
 ---
 
+## Recommendation to the team
 
-## Key Takeaways
+Bring Q4 and Q5 to the meeting as **one view**: each category's average valuation next to its number of companies. That answers the real question, "where is the value, and how much competition is there?", in one table instead of two.
 
+```sql
+SELECT category,
+       COUNT(*)                 AS companies,
+       ROUND(AVG(valuation), 2) AS avg_valuation
+FROM startups
+GROUP BY category
+ORDER BY avg_valuation DESC;
+```
 
-- Always explore the data first
-- Use aggregate functions to summarize information
-- Use GROUP BY to compare categories or locations
-- Use HAVING to filter aggregated results
-- Order results to highlight trends
+## Data questions to resolve first
 
+| Issue | Why it matters |
+|---|---|
+| Are valuations in the same currency, and from the same date? | Otherwise totals and averages compare unlike things |
+| Do some companies have no valuation or funding recorded? | `AVG` ignores missing values, which can skew a category |
+| Is `category` consistent (for example "Fintech" vs "FinTech")? | Inconsistent labels split one market into two |
+| Are averages distorted by one very large company? | A median or a "without outliers" view may be fairer |
 
-This workflow applies to almost any SQL-based data analysis task.
-
+**Skills shown:** `COUNT`, `SUM`, `AVG`, `MIN`, `MAX`, `ROUND`, `GROUP BY`, `HAVING`, `ORDER BY`, plus framing analysis around stakeholder questions and checking data quality before drawing conclusions.

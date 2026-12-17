@@ -102,9 +102,9 @@ nav:
           - Pulse API Reference: api-examples/pulse-api-reference.md
           - Unity Onboarding Docs: game-docs-example/overview.md
       - SQL Examples:
-          - New York Restaurants: sql-examples/new-york-restaurants.md
-          - SQLite: sql-examples/sqlite.md
-          - Trends in Startups: sql-examples/trends-in-startups.md
+          - Restaurant Search Requirements: sql-examples/new-york-restaurants.md
+          - Market Sizing with Census Data: sql-examples/sqlite.md
+          - Startup Market Landscape: sql-examples/trends-in-startups.md
       - BI Dashboards:
           - Overview: dashboard/index.md
           - Sales Analytics: dashboard/dashboard-example-one.md
