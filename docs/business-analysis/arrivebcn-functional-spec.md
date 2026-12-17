@@ -42,6 +42,26 @@ Situations outside scope are routed to the **Other situations** section on the p
 | Newcomer, after arrival | Track progress and find the next step |
 | Partner, relocation adviser or employer | Share an accurate checklist with someone else |
 
+### 1.5 User journey
+
+```mermaid
+sequenceDiagram
+  actor N as Newcomer
+  participant P as Planner
+  participant B as Browser storage
+  participant O as Official sites
+  N->>P: Answer nationality and activity
+  P->>P: Show or hide the visa and housing questions
+  N->>P: Answer the remaining questions
+  P->>P: Build the route from the decision table
+  P->>B: Save answers
+  P-->>N: Ordered checklist, first step open
+  N->>O: Follow the official link, book and attend
+  N->>P: Tick the step as done
+  P->>B: Save ticks
+  P-->>N: Progress updated, next step highlighted
+```
+
 ---
 
 ## 2. Assumptions and constraints
@@ -87,6 +107,21 @@ Situations outside scope are routed to the **Other situations** section on the p
 - **AC-04.3** Given I select "Clear ticks", then all ticks are removed and my answers are kept.
 - **AC-04.4** Given I select "Start again", then all answers are cleared and focus returns to the first question.
 
+Each step moves through these states:
+
+```mermaid
+stateDiagram-v2
+  direction LR
+  state "To do" as ToDo
+  state "Next step (details open)" as Next
+  state "Done" as Done
+  [*] --> ToDo: route generated
+  ToDo --> Next: becomes the first unticked step
+  Next --> Done: user ticks Done
+  ToDo --> Done: user ticks Done
+  Done --> ToDo: user unticks, or selects Clear ticks
+```
+
 **US-05: Share my checklist**
 
 *As a newcomer, I want to copy my checklist, so that I can send it to a partner or keep it in my notes.*
@@ -121,7 +156,41 @@ flowchart TD
   R --> S[Show ordered steps,<br/>housing-specific documents in padrón step]
 ```
 
-### 4.3 Routing decision table
+### 4.3 How a route is built
+
+The planner adds steps in a fixed order, checking each condition in turn:
+
+```mermaid
+flowchart TD
+  S([Answers complete]) --> A{Just need an NIE?}
+  A -- Yes --> N[NIE → Digital certificate]
+  A -- No --> B{Study or own means?}
+  B -- Yes --> I[Add: Insurance]
+  B -- No --> C
+  I --> C{Non-EU without a visa?}
+  C -- Yes, remote worker --> D[Add: SS cover, Nomad visa]
+  C -- Yes, any other activity --> V[Add: Visa]
+  C -- No --> P
+  D --> P[Add: Padrón]
+  V --> P
+  P --> W{Employee or freelancer?}
+  W -- Yes --> SS[Add: SS number]
+  W -- No --> R
+  SS --> R{Remote worker who is EU<br/>or already has a visa?}
+  R -- Yes --> SC[Add: SS cover]
+  R -- No --> E
+  SC --> E{EU citizen?}
+  E -- Yes --> E1[Add: Autónomo if freelancer,<br/>then Green NIE]
+  E -- No --> E2[Add: TIE,<br/>then Autónomo if freelancer]
+  E1 --> BK[Add: Bank account, optional]
+  E2 --> BK
+  BK --> F[Add: Digital certificate]
+  F --> H{Study or own means?}
+  H -- Yes --> HC[Add: Healthcare check]
+  H -- No --> HT[Add: Health card]
+```
+
+### 4.4 Routing decision table
 
 The route depends on nationality, activity and visa status. Housing changes only the documents listed in the padrón step (BR-07), not the steps.
 
@@ -149,7 +218,7 @@ The route depends on nationality, activity and visa status. Housing changes only
 
 **Key:** SS no. = Social Security number · SS cover = Social Security cover for remote workers (A1 certificate or Spanish registration) · Green NIE = EU resident registration certificate · TIE = foreigner ID card · Healthcare check = access to public healthcare without Social Security
 
-### 4.4 Content rules
+### 4.5 Content rules
 
 | ID | Rule |
 |---|---|
@@ -168,7 +237,7 @@ The route depends on nationality, activity and visa status. Housing changes only
 |---|---|---|---|
 | FR-01 | Show question 1 (nationality) and question 2 (activity) as single-choice options, with no answer preselected. | Must | BR-01, US-01 |
 | FR-02 | Show or hide the visa and housing questions, and renumber them, according to the display rules. | Must | BR-02 to BR-04, US-02 |
-| FR-03 | Generate the route from the decision table as soon as all shown questions are answered. | Must | §4.3, US-01 |
+| FR-03 | Generate the route from the decision table as soon as all shown questions are answered. | Must | §4.3, §4.4, US-01 |
 | FR-04 | For each step, show its name, place, description, documents, tip, official link and guide link. | Must | BR-07 to BR-10, US-01, US-03 |
 | FR-05 | Substitute housing-, activity- and nationality-specific content in the relevant steps. | Must | BR-07 to BR-09, US-03 |
 | FR-06 | Let the user tick steps as done, update the progress count, and move the "Next step" label. | Should | US-04 |
