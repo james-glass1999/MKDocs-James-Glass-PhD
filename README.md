@@ -1,4 +1,4 @@
-# James Glass, PhD: Business Analyst Portfolio
+# James Glass PhD: Business Analyst Portfolio
 
 Source for **[jamesglassphd.com](https://jamesglassphd.com)**, my portfolio as a Business Analyst (IIBA ECBA) with 8 years in technical writing and documentation at King (Activision Blizzard).
 

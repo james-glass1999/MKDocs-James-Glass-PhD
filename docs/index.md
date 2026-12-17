@@ -1,5 +1,5 @@
 ---
-title: James Glass, PhD | Business Analyst
+title: James Glass PhD | Business Analyst
 hide:
   - navigation
   - toc
@@ -11,7 +11,7 @@ hide:
 
 <div markdown>
 
-# James Glass, PhD
+# James Glass PhD
 
 **Business Analyst · IIBA ECBA certified · 8 years at King (Activision Blizzard)**
 
