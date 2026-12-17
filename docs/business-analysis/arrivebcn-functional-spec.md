@@ -62,6 +62,8 @@ sequenceDiagram
   P-->>N: Progress updated, next step highlighted
 ```
 
+<p class="fig-caption" markdown>**Figure 1. Sequence diagram:** the user journey, showing what the newcomer, the planner, browser storage and official sites each do.</p>
+
 ---
 
 ## 2. Assumptions and constraints
@@ -122,6 +124,8 @@ stateDiagram-v2
   Done --> ToDo: user unticks, or selects Clear ticks
 ```
 
+<p class="fig-caption" markdown>**Figure 2. State diagram:** how each step moves between To do, Next step and Done.</p>
+
 **US-05: Share my checklist**
 
 *As a newcomer, I want to copy my checklist, so that I can send it to a partner or keep it in my notes.*
@@ -156,6 +160,8 @@ flowchart TD
   R --> S[Show ordered steps,<br/>housing-specific documents in padrón step]
 ```
 
+<p class="fig-caption" markdown>**Figure 3. Flowchart (question flow):** which questions appear, depending on earlier answers.</p>
+
 ### 4.3 How a route is built
 
 The planner adds steps in a fixed order, checking each condition in turn:
@@ -189,6 +195,8 @@ flowchart TD
   H -- Yes --> HC[Add: Healthcare check]
   H -- No --> HT[Add: Health card]
 ```
+
+<p class="fig-caption" markdown>**Figure 4. Flowchart (route-building logic):** how the planner adds each step to a route, in order.</p>
 
 ### 4.4 Routing decision table
 
