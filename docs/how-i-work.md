@@ -8,7 +8,7 @@ I follow the same six steps whether the problem is a documentation platform, a s
 
 <div class="hiw-strip"><a class="hiw-step" href="#1-discover-understand-the-problem-and-make-the-case"><span class="hiw-num">1</span><span class="hiw-name">Discover</span><span class="hiw-sub">Make the case</span></a><a class="hiw-step" href="#2-elicit-find-out-what-people-actually-need"><span class="hiw-num">2</span><span class="hiw-name">Elicit</span><span class="hiw-sub">Find real needs</span></a><a class="hiw-step" href="#3-analyse-and-model-see-how-the-work-really-happens"><span class="hiw-num">3</span><span class="hiw-name">Analyse</span><span class="hiw-sub">Model the work</span></a><a class="hiw-step" href="#4-specify-and-prioritise-agree-what-gets-built-and-in-what-order"><span class="hiw-num">4</span><span class="hiw-name">Specify</span><span class="hiw-sub">Agree and prioritise</span></a><a class="hiw-step" href="#5-validate-and-deliver-make-sure-what-ships-is-right"><span class="hiw-num">5</span><span class="hiw-name">Deliver</span><span class="hiw-sub">Validate and ship</span></a><a class="hiw-step" href="#6-measure-and-improve-check-it-worked-then-do-better"><span class="hiw-num">6</span><span class="hiw-name">Measure</span><span class="hiw-sub">Check and improve</span></a></div>
 
-<p class="fig-caption" markdown>**My approach:** six steps, with what I learn in step 6 feeding the next change. Select a step to jump to it.</p>
+<p class="fig-caption hiw-caption" markdown>What I learn in step 6 feeds the next change. Select a step to read more.</p>
 
 ---
 

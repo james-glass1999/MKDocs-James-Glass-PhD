@@ -138,7 +138,7 @@ extra:
       link: https://www.linkedin.com/in/jamesglassphd
 
 extra_css:
-  - assets/stylesheets/site-v10.css
+  - assets/stylesheets/site-v11.css
 
 extra_javascript:
   - assets/js/contact-v2.js
