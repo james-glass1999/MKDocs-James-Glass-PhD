@@ -19,7 +19,7 @@ I wanted this site to publish regular articles with as little manual work as pos
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
   A[Monthly schedule<br/>or manual run] --> B[Read titles of<br/>existing posts]
   B --> C[Claude API drafts post<br/>avoiding those topics]
   C --> D{Duplicate<br/>title?}

@@ -96,6 +96,7 @@ nav:
           - Risk & Requirements: business-analysis/risk-and-requirements.md
           - User Stories & Use Cases: business-analysis/user-stories-and-use-cases.md
       - ArriveBCN:
+          - Overview: business-analysis/arrivebcn/index.md
           - Functional Specification: business-analysis/arrivebcn-functional-spec.md
 
   - Work Samples:

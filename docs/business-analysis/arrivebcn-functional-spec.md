@@ -164,39 +164,23 @@ flowchart TD
 
 ### 4.3 How a route is built
 
-The planner adds steps in a fixed order, checking each condition in turn:
+The planner builds every route in the same fixed order. It checks each condition in turn and adds the step only if the condition is true. "Just need an NIE" skips all of this and returns NIE → Digital certificate.
 
-```mermaid
-flowchart TD
-  S([Answers complete]) --> A{Just need an NIE?}
-  A -- Yes --> N[NIE → Digital certificate]
-  A -- No --> B{Study or own means?}
-  B -- Yes --> I[Add: Insurance]
-  B -- No --> C
-  I --> C{Non-EU without a visa?}
-  C -- Yes, remote worker --> D[Add: SS cover, Nomad visa]
-  C -- Yes, any other activity --> V[Add: Visa]
-  C -- No --> P
-  D --> P[Add: Padrón]
-  V --> P
-  P --> W{Employee or freelancer?}
-  W -- Yes --> SS[Add: SS number]
-  W -- No --> R
-  SS --> R{Remote worker who is EU<br/>or already has a visa?}
-  R -- Yes --> SC[Add: SS cover]
-  R -- No --> E
-  SC --> E{EU citizen?}
-  E -- Yes --> E1[Add: Autónomo if freelancer,<br/>then Green NIE]
-  E -- No --> E2[Add: TIE,<br/>then Autónomo if freelancer]
-  E1 --> BK[Add: Bank account, optional]
-  E2 --> BK
-  BK --> F[Add: Digital certificate]
-  F --> H{Study or own means?}
-  H -- Yes --> HC[Add: Healthcare check]
-  H -- No --> HT[Add: Health card]
-```
+| Order | Step added | Condition |
+|---|---|---|
+| 1 | Insurance | Activity is study or own means |
+| 2a | SS cover, then Nomad visa | Non-EU, no visa yet, and remote worker |
+| 2b | Visa | Non-EU, no visa yet, any other activity |
+| 3 | Padrón | Always |
+| 4 | SS number | Employee or freelancer |
+| 5 | SS cover | Remote worker who is EU or already has a visa |
+| 6a | Autónomo, then Green NIE | EU citizen (Autónomo only if freelancer) |
+| 6b | TIE, then Autónomo | Non-EU citizen (Autónomo only if freelancer) |
+| 7 | Bank account (optional) | Always |
+| 8 | Digital certificate | Always |
+| 9 | Healthcare check *or* Health card | Healthcare check for study or own means; Health card for everyone else |
 
-<p class="fig-caption" markdown>**Figure 4. Flowchart (route-building logic):** how the planner adds each step to a route, in order.</p>
+<p class="fig-caption" markdown>**Figure 4. Route-building order:** the sequence and conditions the planner applies to every route except NIE-only.</p>
 
 ### 4.4 Routing decision table
 

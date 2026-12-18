@@ -28,7 +28,7 @@ Every step in every guide links to the official page it comes from and shows whe
 Official pages change without notice. A workflow runs every morning:
 
 ```mermaid
-flowchart LR
+flowchart TD
   A[Daily check] --> B[Download each of the<br/>42 official pages]
   B --> C{Text changed since<br/>last snapshot?}
   C -- No --> D[Nothing to do]

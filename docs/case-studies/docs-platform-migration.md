@@ -96,7 +96,7 @@ flowchart TD
   A --> B
   E --> F
   G -.->|same questions<br/>repeat| B
-  classDef pain fill:#fdecea,stroke:#c62828,color:#7a1c1c;
+  classDef pain fill:#c62828,stroke:#8e1b1b,color:#ffffff;
   class B,D,G pain;
 ```
 
@@ -122,7 +122,7 @@ flowchart TD
   R --> P
   P --> F
   FB -->|recurring issues<br/>fixed at source| U
-  classDef gain fill:#e8f5e9,stroke:#2e7d32,color:#1b4d1f;
+  classDef gain fill:#2e7d32,stroke:#1b5e20,color:#ffffff;
   class B,R,P,FB gain;
 ```
 

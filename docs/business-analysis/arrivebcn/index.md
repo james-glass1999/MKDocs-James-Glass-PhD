@@ -1,0 +1,14 @@
+# ArriveBCN: BA Artifacts
+
+[ArriveBCN](https://arrivebcn.com) is a free, bilingual guide I built for people moving to Barcelona, with a planner that gives each newcomer an ordered checklist of the paperwork they need. This section holds the formal BA artifacts for it, added as each one is completed.
+
+| Artifact | What it covers | Status |
+|---|---|---|
+| [Functional specification](../arrivebcn-functional-spec.md) | User stories with acceptance criteria, business rules, a 17-rule decision table, functional and non-functional requirements, traceability matrix, open questions | Done |
+| Stakeholder map | Newcomers, employers, gestorías, official services | Next |
+| User personas | The main newcomer types | Planned |
+| As-is journey map | A typical arrival, with pain points | Planned |
+| MoSCoW backlog | Next features and cities, prioritised | Planned |
+| KPIs | What success looks like and how it's measured | Planned |
+
+For the product story (the problem, what I built and how the guides stay accurate) see the [ArriveBCN case study](../../case-studies/arrivebcn.md).
