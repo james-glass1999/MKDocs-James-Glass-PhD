@@ -2476,7 +2476,7 @@
 </table>
 <h2 id="how-it-works">How it works</h2>
 <pre class="mermaid"><code>flowchart TD
-  A[Monthly schedule&lt;br/&gt;or manual run] --&gt; B[Read titles of&lt;br/&gt;existing posts]
+  A[Manual run&lt;br/&gt;monthly schedule paused] --&gt; B[Read titles of&lt;br/&gt;existing posts]
   B --&gt; C[Claude API drafts post&lt;br/&gt;avoiding those topics]
   C --&gt; D{Duplicate&lt;br/&gt;title?}
   D -- Yes --&gt; E[Stop the run]
@@ -2485,7 +2485,7 @@
   G --&gt; H[Strict MkDocs build]
   H --&gt; I[Deploy to&lt;br/&gt;GitHub Pages]</code></pre>
 <ol>
-<li>A GitHub Actions workflow runs on a monthly schedule, or on demand.</li>
+<li>A GitHub Actions workflow runs on demand. It used to run monthly; that schedule is now paused.</li>
 <li>A Python step calls the Claude API with a prompt that sets the structure, length and topic rules.</li>
 <li>The script turns the response into a blog post: title, date, post-specific tags, an "AI-assisted content" notice and an excerpt marker.</li>
 <li>The post is committed back to the repository.</li>

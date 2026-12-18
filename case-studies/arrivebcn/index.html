@@ -2490,6 +2490,9 @@
   C -- No --&gt; D[Nothing to do]
   C -- Yes --&gt; E[Save new snapshot&lt;br/&gt;with dated history]
   E --&gt; F[Open an issue: what changed&lt;br/&gt;and which guide is affected]
+  F --&gt; R{I review the change}
+  R -- Rule, fee, form or deadline changed --&gt; U[Update the guide and&lt;br/&gt;its Last checked date]
+  R -- Wording or layout only --&gt; X[Close the issue]
   B --&gt; G{Unreachable&lt;br/&gt;3 days running?}
   G -- Yes --&gt; H[Open an issue to&lt;br/&gt;check the source]</code></pre>
 <p>This turns "is our guide still right?" from a guess into a work queue: each change arrives with the exact lines added and removed and the guide that needs reviewing. A second daily check catches broken links.</p>
