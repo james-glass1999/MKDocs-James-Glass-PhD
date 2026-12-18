@@ -155,3 +155,14 @@ figure figcaption {
 .md-typeset .hiw-sub { font-size: 0.65rem; opacity: 0.75; line-height: 1.3; margin-top: 0.15rem; }
 @media (max-width: 900px) { .md-typeset .hiw-strip { grid-template-columns: repeat(3, 1fr); } }
 .md-typeset .hiw-caption { margin-top: 0.9rem; margin-bottom: 1.6rem; }
+
+/* Current page in the side menu: navy bold, distinct from amber section headings */
+.md-nav--primary .md-nav__link--active,
+.md-nav--primary .md-nav__link--active .md-ellipsis,
+.md-nav--primary .md-nav__item--active > .md-nav__link:not(.md-nav__container) { color: var(--md-primary-fg-color) !important; font-weight: 700; }
+[data-md-color-scheme="slate"] .md-nav--primary .md-nav__link--active,
+[data-md-color-scheme="slate"] .md-nav--primary .md-nav__link--active .md-ellipsis { color: #8ab4f8 !important; }
+/* The page's own contents, nested under it */
+.md-nav--primary .md-nav--secondary { border-left: 2px solid var(--md-default-fg-color--lightest); margin-left: 0.6rem; }
+.md-nav--primary .md-nav--secondary .md-nav__link { font-size: 0.68rem; opacity: 0.85; }
+.md-nav--primary .md-nav--secondary .md-nav__title { display: none; }

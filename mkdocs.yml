@@ -18,6 +18,7 @@ theme:
     - toc.follow
     - navigation.expand
     - navigation.sections
+    - toc.integrate
     - navigation.path
     - search.share
     - search.highlight
@@ -138,7 +139,7 @@ extra:
       link: https://www.linkedin.com/in/jamesglassphd
 
 extra_css:
-  - assets/stylesheets/site-v11.css
+  - assets/stylesheets/site-v12.css
 
 extra_javascript:
   - assets/js/contact-v2.js

@@ -1,6 +1,6 @@
 # ArriveBCN Planner: Functional Specification
 
-| | |
+| Document | Details |
 |---|---|
 | **Product** | ArriveBCN "What do I need?" planner ([try it](https://arrivebcn.com/planner/)) |
 | **Document type** | Functional specification (as built) |
