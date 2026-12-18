@@ -13,7 +13,7 @@
         <link rel="canonical" href="https://jamesglassphd.com/business-analysis/arrivebcn-functional-spec/">
       
       
-        <link rel="prev" href="../user-stories-and-use-cases/">
+        <link rel="prev" href="../arrivebcn/">
       
       
         <link rel="next" href="../../work-samples/">
@@ -940,6 +940,10 @@
     
       
         
+          
+        
+      
+        
       
     
     
@@ -960,8 +964,9 @@
         <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" checked>
         
           
-          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../arrivebcn/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -975,8 +980,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_2" id="__nav_4_2_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_4_2">
@@ -988,6 +999,8 @@
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
+            
+              
             
               
                 
@@ -2593,7 +2606,7 @@
     
     
       <li class="md-path__item">
-        <a href="./" class="md-path__link">
+        <a href="../arrivebcn/" class="md-path__link">
           
   <span class="md-ellipsis">
     ArriveBCN
@@ -2821,35 +2834,74 @@
   R --&gt; S[Show ordered steps,&lt;br/&gt;housing-specific documents in padrón step]</code></pre>
 <p class="fig-caption"><strong>Figure 3. Flowchart (question flow):</strong> which questions appear, depending on earlier answers.</p>
 <h3 id="43-how-a-route-is-built">4.3 How a route is built</h3>
-<p>The planner adds steps in a fixed order, checking each condition in turn:</p>
-<pre class="mermaid"><code>flowchart TD
-  S([Answers complete]) --&gt; A{Just need an NIE?}
-  A -- Yes --&gt; N[NIE → Digital certificate]
-  A -- No --&gt; B{Study or own means?}
-  B -- Yes --&gt; I[Add: Insurance]
-  B -- No --&gt; C
-  I --&gt; C{Non-EU without a visa?}
-  C -- Yes, remote worker --&gt; D[Add: SS cover, Nomad visa]
-  C -- Yes, any other activity --&gt; V[Add: Visa]
-  C -- No --&gt; P
-  D --&gt; P[Add: Padrón]
-  V --&gt; P
-  P --&gt; W{Employee or freelancer?}
-  W -- Yes --&gt; SS[Add: SS number]
-  W -- No --&gt; R
-  SS --&gt; R{Remote worker who is EU&lt;br/&gt;or already has a visa?}
-  R -- Yes --&gt; SC[Add: SS cover]
-  R -- No --&gt; E
-  SC --&gt; E{EU citizen?}
-  E -- Yes --&gt; E1[Add: Autónomo if freelancer,&lt;br/&gt;then Green NIE]
-  E -- No --&gt; E2[Add: TIE,&lt;br/&gt;then Autónomo if freelancer]
-  E1 --&gt; BK[Add: Bank account, optional]
-  E2 --&gt; BK
-  BK --&gt; F[Add: Digital certificate]
-  F --&gt; H{Study or own means?}
-  H -- Yes --&gt; HC[Add: Healthcare check]
-  H -- No --&gt; HT[Add: Health card]</code></pre>
-<p class="fig-caption"><strong>Figure 4. Flowchart (route-building logic):</strong> how the planner adds each step to a route, in order.</p>
+<p>The planner builds every route in the same fixed order. It checks each condition in turn and adds the step only if the condition is true. "Just need an NIE" skips all of this and returns NIE → Digital certificate.</p>
+<table>
+<thead>
+<tr>
+<th>Order</th>
+<th>Step added</th>
+<th>Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Insurance</td>
+<td>Activity is study or own means</td>
+</tr>
+<tr>
+<td>2a</td>
+<td>SS cover, then Nomad visa</td>
+<td>Non-EU, no visa yet, and remote worker</td>
+</tr>
+<tr>
+<td>2b</td>
+<td>Visa</td>
+<td>Non-EU, no visa yet, any other activity</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Padrón</td>
+<td>Always</td>
+</tr>
+<tr>
+<td>4</td>
+<td>SS number</td>
+<td>Employee or freelancer</td>
+</tr>
+<tr>
+<td>5</td>
+<td>SS cover</td>
+<td>Remote worker who is EU or already has a visa</td>
+</tr>
+<tr>
+<td>6a</td>
+<td>Autónomo, then Green NIE</td>
+<td>EU citizen (Autónomo only if freelancer)</td>
+</tr>
+<tr>
+<td>6b</td>
+<td>TIE, then Autónomo</td>
+<td>Non-EU citizen (Autónomo only if freelancer)</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Bank account (optional)</td>
+<td>Always</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Digital certificate</td>
+<td>Always</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Healthcare check <em>or</em> Health card</td>
+<td>Healthcare check for study or own means; Health card for everyone else</td>
+</tr>
+</tbody>
+</table>
+<p class="fig-caption"><strong>Figure 4. Route-building order:</strong> the sequence and conditions the planner applies to every route except NIE-only.</p>
 <h3 id="44-routing-decision-table">4.4 Routing decision table</h3>
 <p>The route depends on nationality, activity and visa status. Housing changes only the documents listed in the padrón step (BR-07), not the steps.</p>
 <table>
@@ -3272,7 +3324,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../user-stories-and-use-cases/" class="md-footer__link md-footer__link--prev" aria-label="Previous: User Stories &amp; Use Cases">
+          <a href="../arrivebcn/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Overview">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -3282,7 +3334,7 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                User Stories & Use Cases
+                Overview
               </div>
             </div>
           </a>

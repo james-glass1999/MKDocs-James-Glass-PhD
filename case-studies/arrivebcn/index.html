@@ -1074,6 +1074,10 @@
     
       
         
+          
+        
+      
+        
       
     
     
@@ -1093,8 +1097,9 @@
         <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_2" >
         
           
-          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../business-analysis/arrivebcn/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -1108,8 +1113,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_4_2">
@@ -1121,6 +1132,8 @@
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
+            
+              
             
               
                 
@@ -2471,7 +2484,7 @@
 <p>Every step in every guide links to the official page it comes from and shows when it was last checked. Behind the scenes, a source register maps <strong>42 official pages</strong> to the guide that depends on each one, so any rule can be traced back to where it came from.</p>
 <h3 id="change-and-impact-monitoring">Change and impact monitoring</h3>
 <p>Official pages change without notice. A workflow runs every morning:</p>
-<pre class="mermaid"><code>flowchart LR
+<pre class="mermaid"><code>flowchart TD
   A[Daily check] --&gt; B[Download each of the&lt;br/&gt;42 official pages]
   B --&gt; C{Text changed since&lt;br/&gt;last snapshot?}
   C -- No --&gt; D[Nothing to do]

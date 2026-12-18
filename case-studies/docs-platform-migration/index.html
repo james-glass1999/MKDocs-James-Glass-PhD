@@ -1074,6 +1074,10 @@
     
       
         
+          
+        
+      
+        
       
     
     
@@ -1093,8 +1097,9 @@
         <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_2" >
         
           
-          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
-            
+          <div class="md-nav__link md-nav__container">
+            <a href="../../business-analysis/arrivebcn/" class="md-nav__link ">
+              
   
   
   <span class="md-ellipsis">
@@ -1108,8 +1113,14 @@
   
   
 
-            <span class="md-nav__icon md-icon"></span>
-          </label>
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
         
         <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_4_2">
@@ -1121,6 +1132,8 @@
 
           </label>
           <ul class="md-nav__list" data-md-scrollfix>
+            
+              
             
               
                 
@@ -2549,7 +2562,7 @@
   A --&gt; B
   E --&gt; F
   G -.-&gt;|same questions&lt;br/&gt;repeat| B
-  classDef pain fill:#fdecea,stroke:#c62828,color:#7a1c1c;
+  classDef pain fill:#c62828,stroke:#8e1b1b,color:#ffffff;
   class B,D,G pain;</code></pre>
 <p class="fig-caption"><strong>Figure 3. As-is process:</strong> how a doc reached users before the change. Red steps are the main pain points.</p>
 <p><strong>To-be process (docs-as-code):</strong> documentation built into the release cycle.</p>
@@ -2570,7 +2583,7 @@
   R --&gt; P
   P --&gt; F
   FB --&gt;|recurring issues&lt;br/&gt;fixed at source| U
-  classDef gain fill:#e8f5e9,stroke:#2e7d32,color:#1b4d1f;
+  classDef gain fill:#2e7d32,stroke:#1b5e20,color:#ffffff;
   class B,R,P,FB gain;</code></pre>
 <p class="fig-caption"><strong>Figure 4. To-be process:</strong> documentation linked to features from the start and published with each release. Green steps are the main improvements.</p>
 <h3 id="4-rolled-it-out-and-closed-the-feedback-loop">4. Rolled it out and closed the feedback loop</h3>
