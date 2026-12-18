@@ -20,7 +20,7 @@ I wanted this site to publish regular articles with as little manual work as pos
 
 ```mermaid
 flowchart TD
-  A[Monthly schedule<br/>or manual run] --> B[Read titles of<br/>existing posts]
+  A[Manual run<br/>monthly schedule paused] --> B[Read titles of<br/>existing posts]
   B --> C[Claude API drafts post<br/>avoiding those topics]
   C --> D{Duplicate<br/>title?}
   D -- Yes --> E[Stop the run]
@@ -30,7 +30,7 @@ flowchart TD
   H --> I[Deploy to<br/>GitHub Pages]
 ```
 
-1. A GitHub Actions workflow runs on a monthly schedule, or on demand.
+1. A GitHub Actions workflow runs on demand. It used to run monthly; that schedule is now paused.
 2. A Python step calls the Claude API with a prompt that sets the structure, length and topic rules.
 3. The script turns the response into a blog post: title, date, post-specific tags, an "AI-assisted content" notice and an excerpt marker.
 4. The post is committed back to the repository.

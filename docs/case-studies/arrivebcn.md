@@ -34,6 +34,9 @@ flowchart TD
   C -- No --> D[Nothing to do]
   C -- Yes --> E[Save new snapshot<br/>with dated history]
   E --> F[Open an issue: what changed<br/>and which guide is affected]
+  F --> R{I review the change}
+  R -- Rule, fee, form or deadline changed --> U[Update the guide and<br/>its Last checked date]
+  R -- Wording or layout only --> X[Close the issue]
   B --> G{Unreachable<br/>3 days running?}
   G -- Yes --> H[Open an issue to<br/>check the source]
 ```
