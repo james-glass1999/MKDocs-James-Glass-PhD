@@ -46,6 +46,7 @@ Situations outside scope are routed to the **Other situations** section on the p
 
 ```mermaid
 sequenceDiagram
+  autonumber
   actor N as Newcomer
   participant P as Planner
   participant B as Browser storage
