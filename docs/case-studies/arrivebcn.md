@@ -50,7 +50,7 @@ Readers can report a mistake, a broken link or a situation the guides don't cove
 ## BA artifacts
 
 - [x] [Functional specification for the planner](../business-analysis/arrivebcn-functional-spec.md): user stories with acceptance criteria, business rules, a 17-rule decision table, requirements and a traceability matrix
-- [ ] Stakeholder map: newcomers, employers, gestorías, official services
+- [x] [Stakeholder map](../business-analysis/arrivebcn/stakeholder-map.md): newcomers, helpers and official bodies, backed by a 19-response survey
 - [ ] User personas for the main newcomer types
 - [ ] As-is journey map of a typical arrival, with pain points
 - [ ] MoSCoW-prioritised backlog for the next features and cities

@@ -100,6 +100,7 @@ nav:
       - ArriveBCN:
           - Overview: business-analysis/arrivebcn/index.md
           - Functional Specification: business-analysis/arrivebcn-functional-spec.md
+          - Stakeholder Map: business-analysis/arrivebcn/stakeholder-map.md
 
   - Work Samples:
       - Overview: work-samples/index.md
