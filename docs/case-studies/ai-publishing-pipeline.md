@@ -46,7 +46,7 @@ Running it for several months surfaced issues that I treated as defects against 
 - **Topic repetition:** the model kept returning to the same themes, and two posts ended up with the same title. Root cause: the model had no memory of earlier posts. Fix: the workflow now reads every existing title, passes the list into the prompt, and stops the run if a duplicate still appears.
 - **Access token stopped working:** the November run failed before it could read the repository, because the GitHub token it uses was no longer valid. Renewing the token fixed it. Lesson: scheduled jobs need someone watching for failures, and tokens need a renewal date.
 - **Generic tags:** every post had the same three tags. The model now suggests 2–4 tags per post.
-- **Review didn't keep up:** I only checked some posts before they went out. The original label said every post had been reviewed, which wasn't accurate, so I changed it. This is the main reason I paused the schedule: automation is only worth it if the review step is realistic.
+- **Review didn't keep up:** I only checked some posts before they went out. The original label said every post had been reviewed, which wasn't accurate, so I changed it. Lesson: an automated pipeline is only as good as a review step people can realistically keep up with.
 
 ## Where it stands
 
