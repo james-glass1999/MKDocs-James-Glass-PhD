@@ -44,6 +44,7 @@ Running it for several months surfaced issues that I treated as defects against 
 
 - **Duplicate H1 headings and broken excerpts:** fixed by moving the title into front matter and enforcing the excerpt marker in the prompt.
 - **Topic repetition:** the model kept returning to the same themes, and two posts ended up with the same title. Root cause: the model had no memory of earlier posts. Fix: the workflow now reads every existing title, passes the list into the prompt, and stops the run if a duplicate still appears.
+- **Access token stopped working:** the November run failed before it could read the repository, because the GitHub token it uses was no longer valid. Renewing the token fixed it. Lesson: scheduled jobs need someone watching for failures, and tokens need a renewal date.
 - **Generic tags:** every post had the same three tags. The model now suggests 2–4 tags per post.
 
 ## Where it stands
@@ -56,7 +57,7 @@ The code and its run history are public on GitHub.
 
 ![GitHub Actions run history for the AI Blog Draft workflow: monthly scheduled runs from June to December 2026, all successful except one failed run on 1 November](../assets/case-studies/ai-pipeline-run-history.png)
 
-<p class="fig-caption" markdown>**Figure 2. Run history:** the monthly runs in GitHub Actions. The failed run on 1 November is one of the defects described above.</p>
+<p class="fig-caption" markdown>**Figure 2. Run history:** the monthly runs in GitHub Actions. The 1 November run failed because the GitHub access token was no longer valid; after it was renewed, the December run succeeded.</p>
 
 
 - [The workflow file](https://github.com/james-glass1999/MKDocs-James-Glass-PhD/blob/main/.github/workflows/ai-blog.yml): the GitHub Actions job, including the duplicate-title check. The API key is stored in GitHub Secrets, not in the code.
