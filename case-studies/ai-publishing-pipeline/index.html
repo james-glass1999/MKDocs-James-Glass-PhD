@@ -2525,6 +2525,7 @@
   F --&gt; G[Commit to repo]
   G --&gt; H[Strict MkDocs build]
   H --&gt; I[Deploy to&lt;br/&gt;GitHub Pages]</code></pre>
+<p class="fig-caption"><strong>Figure 1. Pipeline flow:</strong> how a post goes from a workflow run to the live site.</p>
 <ol>
 <li>A GitHub Actions workflow runs on demand. It used to run monthly; that schedule is now paused.</li>
 <li>A Python step calls the Claude API with a prompt that sets the structure, length and topic rules.</li>
@@ -2542,7 +2543,9 @@
 <h2 id="where-it-stands">Where it stands</h2>
 <p>I've paused the monthly schedule and taken the AI-drafted posts off the site: for a portfolio, a few reviewed pieces are worth more than a steady feed. The pipeline itself still works and can run on demand.</p>
 <h2 id="see-it-for-yourself">See it for yourself</h2>
-<p>The code and its run history are public on GitHub:</p>
+<p>The code and its run history are public on GitHub.</p>
+<p><img alt="GitHub Actions run history for the AI Blog Draft workflow: monthly scheduled runs from June to December 2026, all successful except one failed run on 1 November" src="../../assets/case-studies/ai-pipeline-run-history.png" /></p>
+<p class="fig-caption"><strong>Figure 2. Run history:</strong> the monthly runs in GitHub Actions. The failed run on 1 November is one of the defects described above.</p>
 <ul>
 <li><a href="https://github.com/james-glass1999/MKDocs-James-Glass-PhD/blob/main/.github/workflows/ai-blog.yml">The workflow file</a>: the GitHub Actions job, including the duplicate-title check. The API key is stored in GitHub Secrets, not in the code.</li>
 <li><a href="https://github.com/james-glass1999/MKDocs-James-Glass-PhD/actions/workflows/ai-blog.yml">Run history</a>: every monthly run, including the failed one that led to a fix.</li>
