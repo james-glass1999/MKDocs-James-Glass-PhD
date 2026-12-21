@@ -31,7 +31,7 @@ In their own words:
 
 > "They make it very vague so you have to go to an agency and spend €100+ to do something that should be simple."
 
-**Limits:** 19 responses is a small sample. 12 respondents hold UK passports and 15 arrived more than 3 years ago, so the results lean towards experienced, English-speaking newcomers and may not reflect current processes.
+**Limits:** 19 responses is a small sample. 12 respondents hold UK passports and 15 arrived more than 3 years ago, so the results lean towards experienced, English-speaking newcomers and may not reflect current processes. There were no follow-up interviews, so the findings rest on the survey answers alone.
 
 ## Stakeholder register
 
@@ -86,7 +86,7 @@ In their own words:
 
 | Group | Approach |
 |---|---|
-| **Manage closely: newcomers** | Design the planner and guides around their routes; test with real users; add a feedback route. Follow-up interviews haven't been done yet; 10 respondents volunteered for one, so they're the next step. |
+| **Manage closely: newcomers** | Design the planner and guides around their routes; test with real users; add a feedback route. Gather feedback through the site itself, for example a short form on each guide. |
 | **Manage closely: gestorías and lawyers** | Be honest that some cases need professional help, and point to it. Explore referral partnerships without letting them bias the guidance. |
 | **Keep satisfied: official bodies** | They won't engage with ArriveBCN directly, so ArriveBCN follows them: link every step to the official page, show a "last checked" date, and monitor their pages daily for changes. |
 | **Keep informed: employers and informal helpers** | Make guides easy to share; keep them accurate so the advice people pass on is right. |
