@@ -48,6 +48,14 @@ Running it for several months surfaced issues that I treated as defects against 
 
 I've paused the monthly schedule and taken the AI-drafted posts off the site: for a portfolio, a few reviewed pieces are worth more than a steady feed. The pipeline itself still works and can run on demand.
 
+## See it for yourself
+
+The code and its run history are public on GitHub:
+
+- [The workflow file](https://github.com/james-glass1999/MKDocs-James-Glass-PhD/blob/main/.github/workflows/ai-blog.yml): the GitHub Actions job, including the duplicate-title check. The API key is stored in GitHub Secrets, not in the code.
+- [Run history](https://github.com/james-glass1999/MKDocs-James-Glass-PhD/actions/workflows/ai-blog.yml): every monthly run, including the failed one that led to a fix.
+- [An example post it produced](https://github.com/james-glass1999/MKDocs-James-Glass-PhD/blob/main/docs/blog/posts/2026-10-01-ai-weekly-draft.md): the raw Markdown, with front matter, tags and the AI-assisted label.
+
 ## What it shows
 
 The same loop I'd use as a BA: define requirements, build, observe real behaviour, trace each defect to its root cause, and change the process, not just the output.
