@@ -30,6 +30,8 @@ flowchart TD
   H --> I[Deploy to<br/>GitHub Pages]
 ```
 
+<p class="fig-caption" markdown>**Figure 1. Pipeline flow:** how a post goes from a workflow run to the live site.</p>
+
 1. A GitHub Actions workflow runs on demand. It used to run monthly; that schedule is now paused.
 2. A Python step calls the Claude API with a prompt that sets the structure, length and topic rules.
 3. The script turns the response into a blog post: title, date, post-specific tags, an "AI-assisted content" notice and an excerpt marker.
@@ -50,7 +52,12 @@ I've paused the monthly schedule and taken the AI-drafted posts off the site: fo
 
 ## See it for yourself
 
-The code and its run history are public on GitHub:
+The code and its run history are public on GitHub.
+
+![GitHub Actions run history for the AI Blog Draft workflow: monthly scheduled runs from June to December 2026, all successful except one failed run on 1 November](../assets/case-studies/ai-pipeline-run-history.png)
+
+<p class="fig-caption" markdown>**Figure 2. Run history:** the monthly runs in GitHub Actions. The failed run on 1 November is one of the defects described above.</p>
+
 
 - [The workflow file](https://github.com/james-glass1999/MKDocs-James-Glass-PhD/blob/main/.github/workflows/ai-blog.yml): the GitHub Actions job, including the duplicate-title check. The API key is stored in GitHub Secrets, not in the code.
 - [Run history](https://github.com/james-glass1999/MKDocs-James-Glass-PhD/actions/workflows/ai-blog.yml): every monthly run, including the failed one that led to a fix.
