@@ -113,6 +113,7 @@ nav:
           - Startup Market Landscape: sql-examples/trends-in-startups.md
       - BI Dashboards:
           - Overview: dashboard/index.md
+          - Barcelona Tourist Flats (Power BI): dashboard/barcelona-tourist-flats.md
           - Sales Analytics: dashboard/dashboard-example-one.md
           - HR Analytics: dashboard/dashboard-example-two.md
       - Diagrams:

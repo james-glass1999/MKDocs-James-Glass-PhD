@@ -17,8 +17,9 @@ Each one starts from a stakeholder's question and ends with a recommendation or 
 - [Startup Market Landscape](../sql-examples/trends-in-startups.md): where the value is and how crowded each market is, for an investment team
 
 ## BI dashboards
-Interactive Looker Studio reports that turn data into decisions.
+Power BI and Looker Studio reports that turn data into decisions.
 
+- [Barcelona Tourist Flats](../dashboard/barcelona-tourist-flats.md) (Power BI): tourist flats per 1,000 residents by neighbourhood, from two real Open Data BCN datasets
 - [Sales Analytics](../dashboard/dashboard-example-one.md): revenue, products, regions and monthly trends
 - [HR Analytics](../dashboard/dashboard-example-two.md): headcount, hiring, pay and performance
 

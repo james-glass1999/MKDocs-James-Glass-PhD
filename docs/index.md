@@ -193,7 +193,7 @@ At King I did business analysis under a documentation title: I built the case fo
 
 - **Business analysis:** requirements elicitation, workshop facilitation, stakeholder analysis, process modelling (as-is / to-be), gap analysis, business cases, risk, MoSCoW, traceability, user personas, root cause analysis
 - **Delivery:** Agile (Scrum / Kanban), SDLC and release alignment, OKR and KPI tracking
-- **Data:** SQL, Python (Pandas) and Excel basics, Looker Studio, BigQuery, survey and CSAT analysis
+- **Data:** SQL, Power BI (Power Query, DAX), Python (Pandas) and Excel basics, Looker Studio, BigQuery, survey and CSAT analysis
 - **Tools:** Jira, Confluence, GitHub, SharePoint, MkDocs, Swagger / OpenAPI
 - **AI:** Claude, ChatGPT, Copilot, prompt engineering, AI-assisted workflow automation
 - **Languages:** English (native), Spanish (professional), Catalan (A2)
