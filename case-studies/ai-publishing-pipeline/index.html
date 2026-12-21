@@ -2538,6 +2538,7 @@
 <ul>
 <li><strong>Duplicate H1 headings and broken excerpts:</strong> fixed by moving the title into front matter and enforcing the excerpt marker in the prompt.</li>
 <li><strong>Topic repetition:</strong> the model kept returning to the same themes, and two posts ended up with the same title. Root cause: the model had no memory of earlier posts. Fix: the workflow now reads every existing title, passes the list into the prompt, and stops the run if a duplicate still appears.</li>
+<li><strong>Access token stopped working:</strong> the November run failed before it could read the repository, because the GitHub token it uses was no longer valid. Renewing the token fixed it. Lesson: scheduled jobs need someone watching for failures, and tokens need a renewal date.</li>
 <li><strong>Generic tags:</strong> every post had the same three tags. The model now suggests 2–4 tags per post.</li>
 </ul>
 <h2 id="where-it-stands">Where it stands</h2>
@@ -2545,7 +2546,7 @@
 <h2 id="see-it-for-yourself">See it for yourself</h2>
 <p>The code and its run history are public on GitHub.</p>
 <p><img alt="GitHub Actions run history for the AI Blog Draft workflow: monthly scheduled runs from June to December 2026, all successful except one failed run on 1 November" src="../../assets/case-studies/ai-pipeline-run-history.png" /></p>
-<p class="fig-caption"><strong>Figure 2. Run history:</strong> the monthly runs in GitHub Actions. The failed run on 1 November is one of the defects described above.</p>
+<p class="fig-caption"><strong>Figure 2. Run history:</strong> the monthly runs in GitHub Actions. The 1 November run failed because the GitHub access token was no longer valid; after it was renewed, the December run succeeded.</p>
 <ul>
 <li><a href="https://github.com/james-glass1999/MKDocs-James-Glass-PhD/blob/main/.github/workflows/ai-blog.yml">The workflow file</a>: the GitHub Actions job, including the duplicate-title check. The API key is stored in GitHub Secrets, not in the code.</li>
 <li><a href="https://github.com/james-glass1999/MKDocs-James-Glass-PhD/actions/workflows/ai-blog.yml">Run history</a>: every monthly run, including the failed one that led to a fix.</li>
