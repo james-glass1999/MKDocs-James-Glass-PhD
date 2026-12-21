@@ -1,0 +1,73 @@
+# ArriveBCN: MoSCoW Backlog
+
+**Project:** [ArriveBCN](https://arrivebcn.com) · **Artifact:** Prioritised backlog · **Version:** 1.0, December 2026 · **Author:** James Glass
+
+## Purpose
+
+This backlog turns the gaps found in the [stakeholder map](stakeholder-map.md), [personas](personas.md) and [as-is journey map](journey-map.md) into a prioritised list of next steps for ArriveBCN. Every item traces back to a piece of evidence: a survey answer, LinkedIn feedback or a persona need.
+
+## How I prioritised
+
+| Priority | Meaning | Rule I used |
+|---|---|---|
+| **Must have** | Do in the next release | Fixes a pain point found in the research, or is needed to learn from real users, and is small enough to do soon |
+| **Should have** | Important, but the site works without it | Serves one persona well, or needs more effort |
+| **Could have** | Nice to have when there's time | Asked for by one or two people, or adds value without fixing a pain point |
+| **Won't have (this time)** | Out of scope for now | Risky, against the project's principles, or too costly to maintain yet |
+
+Effort is my estimate: **S** (a day or less), **M** (a few days), **L** (a week or more, or ongoing upkeep).
+
+## Already in place
+
+These came out of the same research and are live on the site, so they aren't in the backlog: the planner with an ordered route for each situation, daily monitoring of 42 official pages with "last checked" dates, a guide to getting appointments, the non-resident bank account route, the 6-month rule for UK driving licences, a Spanish version of every page, and visitor counts (GoatCounter).
+
+## Must have
+
+| ID | Item | Who it helps | Evidence | Effort |
+|---|---|---|---|---|
+| M1 | **Feedback link on every guide and on the planner results**, so readers can report errors and gaps | All personas; ArriveBCN | No follow-up interviews were done, so feedback through the site is the main way to learn from users | S |
+| M2 | **A short reassurance note** in the planner results and the appointments and TIE guides: delays are normal, and it gets easier | All personas, especially Sarah | LinkedIn feedback from a therapist: the waiting wears people down more than the paperwork; the TIE was the lowest point in the journey map | S |
+| M3 | **"Renting before your paperwork is ready"** section in the renting guide: what to offer a landlord when you don't yet have an NIE, Spanish payslips or a Spanish bank account. The guide already covers temporary and seasonal contracts; this adds the newcomer's side | Sarah, Marco, Amira | LinkedIn feedback from a property company founder; the rental and padrón loop in the journey map | M |
+
+## Should have
+
+| ID | Item | Who it helps | Evidence | Effort |
+|---|---|---|---|---|
+| S1 | **Count planner completions** as an event in GoatCounter, so success can be measured | ArriveBCN | Needed for the KPIs, the next artifact | S |
+| S2 | **"What your employer does, and what you do"** in the planner results for people with a sponsored work permit | Amira | Persona need; one respondent's company provided a lawyer, but the rest was up to them | M |
+| S3 | **Buying property: get your NIE before the notary date**, a short section in the NIE guide | Newcomers who buy | LinkedIn feedback from a property company founder | S |
+
+## Could have
+
+| ID | Item | Who it helps | Evidence | Effort |
+|---|---|---|---|---|
+| C1 | **Email alerts when a rule changes**, using the existing monitoring | All personas | Planned in the original project plan; contradictory and stale information was a problem for 6 of 19 | M |
+| C2 | **A third language** | Amira | One survey respondent asked for instructions in at least 3 main languages | L |
+| C3 | **A short, clearly labelled list of vetted gestorías and lawyers**, possibly with referral links | Newcomers with complex cases | 7 of 19 paid for help; the stakeholder map recommends saying plainly when a case needs a professional | M |
+
+## Won't have (this time)
+
+| ID | Item | Why not |
+|---|---|---|
+| W1 | **Booking appointments automatically** | Bots that grab appointments are part of the problem: one respondent said they took DGT slots within seconds. Excluded in the project plan. |
+| W2 | **A chatbot giving personalised legal answers** | Too risky without legal review. Excluded in the project plan. |
+| W3 | **Publishing rule changes without human review** | Accuracy is the site's main value. Excluded in the project plan. |
+| W4 | **City sections for other Spanish cities** | The Spain-wide guides already apply everywhere, but local pages need monitoring too. Revisit once Barcelona usage shows demand. |
+
+## Traceability
+
+| Item | Pain point or need | Source |
+|---|---|---|
+| M1 | No direct user feedback | [Stakeholder map](stakeholder-map.md#how-arrivebcn-engages-with-each-group), limits of the [personas](personas.md#limits) |
+| M2 | Waiting is stressful | [Stakeholder map: LinkedIn feedback](stakeholder-map.md#feedback-on-linkedin), [journey map: residence card](journey-map.md#3-residence-card-tie) |
+| M3 | Renting before paperwork | [Journey map: settling in](journey-map.md#2-settling-in) |
+| S1 | Measuring success | KPIs (next artifact) |
+| S2 | Employer and newcomer roles unclear | [Persona: Amira](personas.md#amira-non-eu-professional) |
+| S3 | NIE needed before buying | [Stakeholder map: LinkedIn feedback](stakeholder-map.md#feedback-on-linkedin) |
+| C1 | Contradictory, stale information | [Survey at a glance](stakeholder-map.md#survey-at-a-glance) |
+| C2 | Language barrier | [Persona: Amira](personas.md#amira-non-eu-professional) |
+| C3 | Many people pay for help | [Survey at a glance](stakeholder-map.md#survey-at-a-glance) |
+
+## Next
+
+The [KPIs](index.md) will define how to tell whether these changes work, starting with S1.

@@ -93,4 +93,4 @@ This is one persona's journey. EU newcomers (green NIE) and new autónomos follo
 
 ## Next
 
-The gaps in the last table feed the [MoSCoW backlog](index.md), the next artifact in this set.
+The gaps in the last table feed the [MoSCoW backlog](moscow-backlog.md).

@@ -8,7 +8,7 @@
 | [Stakeholder map](stakeholder-map.md) | Newcomers, helpers and official bodies, with influence and interest, backed by a 19-response survey | Done |
 | [User personas](personas.md) | Four survey-based personas: UK lifestyle mover, EU worker, non-EU professional, new autónomo | Done |
 | [As-is journey map](journey-map.md) | Sarah's arrival stage by stage, with pain points, feelings and opportunities for ArriveBCN | Done |
-| MoSCoW backlog | Next features and cities, prioritised | Next |
-| KPIs | What success looks like and how it's measured | Planned |
+| [MoSCoW backlog](moscow-backlog.md) | 13 items prioritised as Must, Should, Could and Won't, each traced to the research | Done |
+| KPIs | What success looks like and how it's measured | Next |
 
 For the product story (the problem, what I built and how the guides stay accurate) see the [ArriveBCN case study](../../case-studies/arrivebcn.md).

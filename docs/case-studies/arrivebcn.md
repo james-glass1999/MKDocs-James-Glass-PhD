@@ -53,7 +53,7 @@ Readers can report a mistake, a broken link or a situation the guides don't cove
 - [x] [Stakeholder map](../business-analysis/arrivebcn/stakeholder-map.md): newcomers, helpers and official bodies, backed by a 19-response survey
 - [x] [User personas](../business-analysis/arrivebcn/personas.md) for the main newcomer types
 - [x] [As-is journey map](../business-analysis/arrivebcn/journey-map.md) of a typical arrival, with pain points
-- [ ] MoSCoW-prioritised backlog for the next features and cities
+- [x] [MoSCoW-prioritised backlog](../business-analysis/arrivebcn/moscow-backlog.md) for the next features
 - [ ] KPIs: what success looks like and how it's measured
 
 [Visit arrivebcn.com](https://arrivebcn.com){ .md-button .md-button--primary }
