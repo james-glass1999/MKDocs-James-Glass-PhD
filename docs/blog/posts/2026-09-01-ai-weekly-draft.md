@@ -11,7 +11,7 @@ tags:
 ---
 
 !!! info "AI-assisted content"
-    This article was generated with AI and reviewed by James Glass.
+    This article was generated with AI and was not reviewed in full before publishing.
 
 A style guide is often the first thing a documentation team creates and the last thing anyone actually reads. When done right, however, a style guide becomes the invisible force that makes your entire content library feel cohesive, trustworthy, and professional. Here is why investing in yours is worth every hour you spend on it.
 

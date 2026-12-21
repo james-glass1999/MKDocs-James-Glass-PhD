@@ -11,7 +11,7 @@ tags:
 ---
 
 !!! info "AI-assisted content"
-    This article was generated with AI and reviewed by James Glass.
+    This article was generated with AI and was not reviewed in full before publishing.
 
 API documentation is often the first real interaction a developer has with your product — and a bad experience there can send them straight to a competitor. Yet many technical writers treat API docs as an afterthought, dumping auto-generated reference pages into a portal and calling it done. Great API documentation is a deliberate craft, and understanding its core components can dramatically improve developer adoption.
 

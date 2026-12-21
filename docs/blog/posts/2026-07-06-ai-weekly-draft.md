@@ -11,7 +11,7 @@ tags:
 ---
 
 !!! info "AI-assisted content"
-    This article was generated with AI and reviewed by James Glass.
+    This article was generated with AI and was not reviewed in full before publishing.
 
 Most API documentation focuses on the happy path — what happens when everything works. But developers spend a surprising amount of their time debugging failures, and the quality of your error messages can make or break their experience with your product.
 

@@ -11,7 +11,7 @@ tags:
 ---
 
 !!! info "AI-assisted content"
-    This article was generated with AI and reviewed by James Glass.
+    This article was generated with AI and was not reviewed in full before publishing.
 
 Technical writing has traditionally lived in a world of proprietary tools — FrameMaker, MadCap Flare, Confluence — where content is often locked behind GUIs and binary file formats. But a growing movement is pulling documentation into the same workflows developers use every day.
 

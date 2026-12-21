@@ -11,7 +11,7 @@ tags:
 ---
 
 !!! info "AI-assisted content"
-    This article was generated with AI and reviewed by James Glass.
+    This article was generated with AI and was not reviewed in full before publishing.
 
 If your codebase lives in Git, gets reviewed in pull requests, and ships through a CI/CD pipeline — why doesn't your documentation?
 

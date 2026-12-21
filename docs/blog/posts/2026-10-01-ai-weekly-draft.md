@@ -11,7 +11,7 @@ tags:
 ---
 
 !!! info "AI-assisted content"
-    This article was generated with AI and reviewed by James Glass.
+    This article was generated with AI and was not reviewed in full before publishing.
 
 Good API documentation can be the difference between a developer integrating your product in an afternoon and abandoning it in frustration after three hours. Yet many technical writers still treat API docs as an afterthought — a dump of endpoints and parameters with no narrative context. This post covers the practices that consistently produce documentation developers genuinely want to use.
 

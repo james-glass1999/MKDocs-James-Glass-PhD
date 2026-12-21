@@ -136,7 +136,7 @@ jobs:
 
           # Add an admonition to indicate the post was AI-generated and reviewed
           admonition = '!!! info "AI-assisted content"\n'
-          admonition += "    This article was generated with AI and reviewed by James Glass.\n"
+          admonition += "    This article was generated with AI and was not reviewed in full before publishing.\n"
 
           # Combine front matter, admonition, and generated content
           content = front_matter + "\n" + admonition + "\n" + generated_content

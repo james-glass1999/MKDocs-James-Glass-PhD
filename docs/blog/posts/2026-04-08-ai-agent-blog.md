@@ -11,7 +11,7 @@ tags:
 ---
 
 !!! info "AI-assisted content"
-    This article was generated with AI and reviewed by James Glass.
+    This article was generated with AI and was not reviewed in full before publishing.
 
 AI agents are starting to transform how documentation teams plan, draft, review, and maintain content. Rather than replacing technical writers, they act as collaborators—handling repetitive tasks, accelerating workflows, and freeing up time for higher-value work like strategy, clarity, and user experience.
 
