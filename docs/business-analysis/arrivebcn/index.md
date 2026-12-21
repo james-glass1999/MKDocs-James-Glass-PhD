@@ -6,8 +6,8 @@
 |---|---|---|
 | [Functional specification](../arrivebcn-functional-spec.md) | User stories with acceptance criteria, business rules, a 17-rule decision table, functional and non-functional requirements, traceability matrix, open questions | Done |
 | [Stakeholder map](stakeholder-map.md) | Newcomers, helpers and official bodies, with influence and interest, backed by a 19-response survey | Done |
-| User personas | The main newcomer types | Next |
-| As-is journey map | A typical arrival, with pain points | Planned |
+| [User personas](personas.md) | Four survey-based personas: UK lifestyle mover, EU worker, non-EU professional, new autónomo | Done |
+| As-is journey map | A typical arrival, with pain points | Next |
 | MoSCoW backlog | Next features and cities, prioritised | Planned |
 | KPIs | What success looks like and how it's measured | Planned |
 

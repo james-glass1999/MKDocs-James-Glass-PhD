@@ -111,8 +111,8 @@ Comments on my posts about the project, before and after launch, added points th
 2. **Not knowing the order** and **contradictory information** are problems ArriveBCN can solve directly: that's what the planner and monitored guides are for.
 3. **Many people pay for help.** ArriveBCN should say plainly when a case needs a professional, rather than compete with them.
 4. **The first months are stressful, not just slow.** A short, reassuring note that delays are normal could help.
-5. **Two loops aren't covered yet:** renting without paperwork in place, and getting the NIE in time to buy property. Both are candidates for the backlog.
+5. **Two loops need more coverage:** the renting guide lists what landlords ask for and the padrón authorisation for rooms, but not how to find a rental before your paperwork is in place; buying property (NIE before the notary date) isn't covered. Both are candidates for the backlog.
 
 ## Next
 
-These findings feed the [user personas and as-is journey map](index.md), the next artifacts in this set.
+These findings feed the [user personas](personas.md) and the as-is journey map, the next artifacts in this set.
