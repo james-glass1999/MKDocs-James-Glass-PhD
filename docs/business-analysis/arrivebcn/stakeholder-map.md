@@ -10,7 +10,7 @@ This map identifies everyone who shapes a newcomer's paperwork journey in Barcel
 
 The map is based on two sources:
 
-- **An online survey of people who moved to Barcelona** (Google Forms, December 2026, **19 responses**). It asked which procedures people did, which was hardest, why, how long it took, where they looked for help and whether they paid.
+- **An online survey of people who moved to Barcelona** (Google Forms, shared in expat groups on Facebook, December 2026, **19 responses**). It asked which procedures people did, which was hardest, why, how long it took, where they looked for help and whether they paid.
 - **The official sources behind the ArriveBCN guides:** the bodies that run each procedure, as listed in the [functional specification](../arrivebcn-functional-spec.md).
 
 ### Survey at a glance
@@ -86,7 +86,7 @@ In their own words:
 
 | Group | Approach |
 |---|---|
-| **Manage closely: newcomers** | Design the planner and guides around their routes; test with real users; add a feedback route. The survey's follow-up interviews (volunteers left an email) are the next step. |
+| **Manage closely: newcomers** | Design the planner and guides around their routes; test with real users; add a feedback route. Follow-up interviews haven't been done yet; 10 respondents volunteered for one, so they're the next step. |
 | **Manage closely: gestorías and lawyers** | Be honest that some cases need professional help, and point to it. Explore referral partnerships without letting them bias the guidance. |
 | **Keep satisfied: official bodies** | They won't engage with ArriveBCN directly, so ArriveBCN follows them: link every step to the official page, show a "last checked" date, and monitor their pages daily for changes. |
 | **Keep informed: employers and informal helpers** | Make guides easy to share; keep them accurate so the advice people pass on is right. |
