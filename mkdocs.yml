@@ -102,6 +102,7 @@ nav:
           - Functional Specification: business-analysis/arrivebcn-functional-spec.md
           - Stakeholder Map: business-analysis/arrivebcn/stakeholder-map.md
           - User Personas: business-analysis/arrivebcn/personas.md
+          - As-Is Journey Map: business-analysis/arrivebcn/journey-map.md
 
   - Work Samples:
       - Overview: work-samples/index.md

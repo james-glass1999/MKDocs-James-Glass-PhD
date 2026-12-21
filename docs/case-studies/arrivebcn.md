@@ -52,7 +52,7 @@ Readers can report a mistake, a broken link or a situation the guides don't cove
 - [x] [Functional specification for the planner](../business-analysis/arrivebcn-functional-spec.md): user stories with acceptance criteria, business rules, a 17-rule decision table, requirements and a traceability matrix
 - [x] [Stakeholder map](../business-analysis/arrivebcn/stakeholder-map.md): newcomers, helpers and official bodies, backed by a 19-response survey
 - [x] [User personas](../business-analysis/arrivebcn/personas.md) for the main newcomer types
-- [ ] As-is journey map of a typical arrival, with pain points
+- [x] [As-is journey map](../business-analysis/arrivebcn/journey-map.md) of a typical arrival, with pain points
 - [ ] MoSCoW-prioritised backlog for the next features and cities
 - [ ] KPIs: what success looks like and how it's measured
 

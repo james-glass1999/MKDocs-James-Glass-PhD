@@ -158,3 +158,7 @@ The route codes refer to the decision table in the [functional specification](..
 ## Limits
 
 These personas rest on a small survey (19 responses), skewed towards UK passport holders who arrived more than 3 years ago, with no follow-up interviews. Ages, nationalities and jobs are illustrative. The personas should be updated as real feedback comes in through the site.
+
+## Next
+
+Sarah's arrival is mapped step by step in the [as-is journey map](journey-map.md).
