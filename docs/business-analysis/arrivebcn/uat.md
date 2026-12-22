@@ -6,6 +6,10 @@
 
 This document checks the planner against its requirements: every rule in the decision table and every acceptance criterion in the [functional specification](../arrivebcn-functional-spec.md). It closes the loop from requirement to test to sign-off.
 
+![The ArriveBCN planner with four questions answered on the left and a 7-step route on the right, starting with "Get your visa or residence permit"](../../assets/ba/planner-route-r08.png)
+
+<p class="fig-caption" markdown>**Figure 1. The planner under test:** route R08 (passport from outside the EU, working for a company, no visa yet, own rental contract). The four answers give a 7-step route, as the decision table expects. This is test TC-R08 below.</p>
+
 ## Plan
 
 | | |
@@ -81,7 +85,17 @@ Each test answers the questions for one rule (with "My own rental contract" for 
 
 ## Issues found
 
-**No defects in the planner.** The first run reported three failures, but all three were mistakes in my test script, not the planner: one test read the step counter instead of the question counter, and two clicked a section closed before reading it. I fixed the script and reran the whole set. Checking a failure before logging it as a defect is part of the process: a false defect wastes the developer's time.
+**Scripted run: no planner defects.** The first run reported three failures, but all three were mistakes in my test script, not the planner: one test read the step counter instead of the question counter, and two clicked a section closed before reading it. I fixed the script and reran the whole set. Checking a failure before logging it as a defect is part of the process: a false defect wastes the developer's time.
+
+**Review of the results: one minor defect.** Looking at the screenshot in Figure 1, I noticed the visa step showed a tip about freelancing on a route for someone working for a company. The tip was fixed text, so it appeared on every non-EU route without a visa, whatever the activity.
+
+| | |
+|---|---|
+| **Defect** | [Issue #73](https://github.com/james-glass1999/arrivebcn/issues/73): freelance tip shown on every non-EU visa step |
+| **Severity** | Minor: wrong advice text, but no wrong step or order |
+| **Why the tests missed it** | AC-01.3 checked that each step *has* a tip, not that the tip fits the route |
+| **Fix** | The freelance tip now shows only on freelance routes; other routes get a general tip. Fixed in English and Spanish and checked in a browser on both routes |
+| **Lesson** | A test that checks content exists doesn't check it's right. Future test scripts will also check route-specific text |
 
 ## Sign-off
 

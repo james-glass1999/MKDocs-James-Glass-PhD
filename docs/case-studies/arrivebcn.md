@@ -45,6 +45,13 @@ This turns "is our guide still right?" from a guess into a work queue: each chan
 
 In December 2026 I fixed the causes of 38 false alerts and added an AI step that drafts an impact note for each real change. See [the AI change-impact assistant](arrivebcn-ai-impact-assistant.md).
 
+Later that month I triaged the open issue queue: 26 issues, of which only 2 needed action. The rest came from two process problems, so I fixed the process rather than just closing the issues:
+
+- **Duplicate alerts:** the link checker opened a new issue every day, even when the only problem was a slow site. It now keeps one issue updated and only raises it for real errors. That cleared 13 duplicates.
+- **Blocked sources:** one ministry site blocks automated checks, so 6 pages showed as "unreachable" every day. These are now checked by hand once a month instead.
+
+Triage also turned up a real discrepancy: the guide and the official page show different prices for a transport pass. It's logged as an issue to check against the 2027 fare update.
+
 ### Feedback loop
 
 Readers can report a mistake, a broken link or a situation the guides don't cover by email. Reports feed directly into guide updates. A "Was this helpful?" button on every guide is next in the [backlog](../business-analysis/arrivebcn/moscow-backlog.md#must-have).
