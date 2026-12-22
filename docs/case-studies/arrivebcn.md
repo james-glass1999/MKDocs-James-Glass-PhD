@@ -1,7 +1,7 @@
 # ArriveBCN: A Paperwork Guide for People Moving to Barcelona
 
-!!! info "In progress"
-    ArriveBCN is live at [arrivebcn.com](https://arrivebcn.com). I'm now working through the formal BA artifacts for it, starting with a functional specification of the planner; this page is updated as each one is done.
+!!! info "Live, with a full set of BA artifacts"
+    ArriveBCN is live at [arrivebcn.com](https://arrivebcn.com). All six BA artifacts are done: functional specification, stakeholder map, personas, as-is journey map, MoSCoW backlog and KPIs. The product keeps evolving as the backlog is worked through.
 
 **Role:** Founder, analyst and builder (my own project) · **Tools:** MkDocs Material, GitHub Actions, Python · **BA techniques:** decision modelling, requirements traceability, change and impact monitoring, feedback loops
 
@@ -45,7 +45,7 @@ This turns "is our guide still right?" from a guess into a work queue: each chan
 
 ### Feedback loop
 
-Readers can report a mistake, a broken link or a situation the guides don't cover. Reports feed directly into guide updates.
+Readers can report a mistake, a broken link or a situation the guides don't cover by email. Reports feed directly into guide updates. A "Was this helpful?" button on every guide is next in the [backlog](../business-analysis/arrivebcn/moscow-backlog.md#must-have).
 
 ## BA artifacts
 
@@ -54,6 +54,6 @@ Readers can report a mistake, a broken link or a situation the guides don't cove
 - [x] [User personas](../business-analysis/arrivebcn/personas.md) for the main newcomer types
 - [x] [As-is journey map](../business-analysis/arrivebcn/journey-map.md) of a typical arrival, with pain points
 - [x] [MoSCoW-prioritised backlog](../business-analysis/arrivebcn/moscow-backlog.md) for the next features
-- [ ] KPIs: what success looks like and how it's measured
+- [x] [KPIs](../business-analysis/arrivebcn/kpis.md): what success looks like and how it's measured
 
 [Visit arrivebcn.com](https://arrivebcn.com){ .md-button .md-button--primary }

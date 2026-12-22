@@ -19,13 +19,13 @@ Effort is my estimate: **S** (a day or less), **M** (a few days), **L** (a week 
 
 ## Already in place
 
-These came out of the same research and are live on the site, so they aren't in the backlog: the planner with an ordered route for each situation, daily monitoring of 42 official pages with "last checked" dates, a guide to getting appointments, the non-resident bank account route, the 6-month rule for UK driving licences, a Spanish version of every page, and visitor counts (GoatCounter).
+These came out of the same research and are live on the site, so they aren't in the backlog: the planner with an ordered route for each situation, daily monitoring of 42 official pages with "last checked" dates, a guide to getting appointments, the non-resident bank account route, the 6-month rule for UK driving licences, a Spanish version of every page, an email address for reporting mistakes, and visitor counts (GoatCounter).
 
 ## Must have
 
 | ID | Item | Who it helps | Evidence | Effort |
 |---|---|---|---|---|
-| M1 | **Feedback link on every guide and on the planner results**, so readers can report errors and gaps | All personas; ArriveBCN | No follow-up interviews were done, so feedback through the site is the main way to learn from users | S |
+| M1 | **Feedback on every guide**: a "Was this helpful?" yes/no and a link to report a mistake. Today, mistakes can only be reported by email from the About page and the planner | All personas; ArriveBCN | No follow-up interviews were done, so feedback through the site is the main way to learn from users | S |
 | M2 | **A short reassurance note** in the planner results and the appointments and TIE guides: delays are normal, and it gets easier | All personas, especially Sarah | LinkedIn feedback from a therapist: the waiting wears people down more than the paperwork; the TIE was the lowest point in the journey map | S |
 | M3 | **"Renting before your paperwork is ready"** section in the renting guide: what to offer a landlord when you don't yet have an NIE, Spanish payslips or a Spanish bank account. The guide already covers temporary and seasonal contracts; this adds the newcomer's side | Sarah, Marco, Amira | LinkedIn feedback from a property company founder; the rental and padrón loop in the journey map | M |
 
@@ -33,7 +33,7 @@ These came out of the same research and are live on the site, so they aren't in 
 
 | ID | Item | Who it helps | Evidence | Effort |
 |---|---|---|---|---|
-| S1 | **Count planner completions** as an event in GoatCounter, so success can be measured | ArriveBCN | Needed for the KPIs, the next artifact | S |
+| S1 | **Count planner completions** as an event in GoatCounter, so success can be measured | ArriveBCN | Needed for [KPI K3](kpis.md#use) | S |
 | S2 | **"What your employer does, and what you do"** in the planner results for people with a sponsored work permit | Amira | Persona need; one respondent's company provided a lawyer, but the rest was up to them | M |
 | S3 | **Buying property: get your NIE before the notary date**, a short section in the NIE guide | Newcomers who buy | LinkedIn feedback from a property company founder | S |
 
@@ -61,7 +61,7 @@ These came out of the same research and are live on the site, so they aren't in 
 | M1 | No direct user feedback | [Stakeholder map](stakeholder-map.md#how-arrivebcn-engages-with-each-group), limits of the [personas](personas.md#limits) |
 | M2 | Waiting is stressful | [Stakeholder map: LinkedIn feedback](stakeholder-map.md#feedback-on-linkedin), [journey map: residence card](journey-map.md#3-residence-card-tie) |
 | M3 | Renting before paperwork | [Journey map: settling in](journey-map.md#2-settling-in) |
-| S1 | Measuring success | KPIs (next artifact) |
+| S1 | Measuring success | [KPIs](kpis.md) |
 | S2 | Employer and newcomer roles unclear | [Persona: Amira](personas.md#amira-non-eu-professional) |
 | S3 | NIE needed before buying | [Stakeholder map: LinkedIn feedback](stakeholder-map.md#feedback-on-linkedin) |
 | C1 | Contradictory, stale information | [Survey at a glance](stakeholder-map.md#survey-at-a-glance) |
@@ -70,4 +70,4 @@ These came out of the same research and are live on the site, so they aren't in 
 
 ## Next
 
-The [KPIs](index.md) will define how to tell whether these changes work, starting with S1.
+The [KPIs](kpis.md) define how to tell whether these changes work, starting with S1.

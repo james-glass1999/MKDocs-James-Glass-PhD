@@ -20,7 +20,7 @@ Short write-ups of real projects: the problem, what I did, and the result.
 
     [:octicons-arrow-right-24: Read](../business-analysis/index.md)
 
--   **ArriveBCN** · *in progress*
+-   **ArriveBCN** · *live*
 
     ---
 
