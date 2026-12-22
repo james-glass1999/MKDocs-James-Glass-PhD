@@ -43,6 +43,8 @@ flowchart TD
 
 This turns "is our guide still right?" from a guess into a work queue: each change arrives with the exact lines added and removed and the guide that needs reviewing. A second daily check catches broken links.
 
+In December 2026 I fixed the causes of 38 false alerts and added an AI step that drafts an impact note for each real change. See [the AI change-impact assistant](arrivebcn-ai-impact-assistant.md).
+
 ### Feedback loop
 
 Readers can report a mistake, a broken link or a situation the guides don't cover by email. Reports feed directly into guide updates. A "Was this helpful?" button on every guide is next in the [backlog](../business-analysis/arrivebcn/moscow-backlog.md#must-have).

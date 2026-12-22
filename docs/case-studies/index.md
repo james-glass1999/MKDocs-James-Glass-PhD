@@ -28,6 +28,14 @@ Short write-ups of real projects: the problem, what I did, and the result.
 
     [:octicons-arrow-right-24: Read](arrivebcn.md)
 
+-   **ArriveBCN AI change-impact assistant**
+
+    ---
+
+    Root-cause fixes that cut 38 false alerts, then Claude triage of real changes against the guides and planner, with a person deciding.
+
+    [:octicons-arrow-right-24: Read](arrivebcn-ai-impact-assistant.md)
+
 -   **AI publishing pipeline**
 
     ---

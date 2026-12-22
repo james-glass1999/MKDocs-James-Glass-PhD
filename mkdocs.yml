@@ -88,6 +88,7 @@ nav:
       - Overview: case-studies/index.md
       - Moving King's Docs off Confluence: case-studies/docs-platform-migration.md
       - ArriveBCN: case-studies/arrivebcn.md
+      - ArriveBCN AI Change-Impact Assistant: case-studies/arrivebcn-ai-impact-assistant.md
       - AI Publishing Pipeline: case-studies/ai-publishing-pipeline.md
 
   - Business Analysis:
