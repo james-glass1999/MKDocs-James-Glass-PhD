@@ -166,3 +166,10 @@ figure figcaption {
 .md-nav--primary .md-nav--secondary { border-left: 2px solid var(--md-default-fg-color--lightest); margin-left: 0.6rem; }
 .md-nav--primary .md-nav--secondary .md-nav__link { font-size: 0.68rem; opacity: 0.85; }
 .md-nav--primary .md-nav--secondary .md-nav__title { display: none; }
+
+/* BPMN diagram: always on white so it reads in dark mode */
+.md-typeset img.bpmn-diagram{background:#fff;padding:12px;border-radius:6px;border:1px solid var(--md-default-fg-color--lightest);width:100%;height:auto}
+
+/* Outline buttons stay readable in dark mode */
+[data-md-color-scheme="slate"] .md-typeset .md-button:not(.md-button--primary) { color: #e6ecf5; border-color: #8ab4f8; }
+[data-md-color-scheme="slate"] .md-typeset .md-button:not(.md-button--primary):hover { color: #142a4a; background-color: #ffb74d; border-color: #ffb74d; }
