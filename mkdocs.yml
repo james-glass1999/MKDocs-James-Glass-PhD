@@ -107,6 +107,7 @@ nav:
           - Process Model (BPMN): business-analysis/arrivebcn/process-model.md
           - MoSCoW Backlog: business-analysis/arrivebcn/moscow-backlog.md
           - KPIs: business-analysis/arrivebcn/kpis.md
+          - User Acceptance Testing: business-analysis/arrivebcn/uat.md
 
   - Work Samples:
       - Overview: work-samples/index.md

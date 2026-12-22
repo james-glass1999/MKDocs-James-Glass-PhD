@@ -1,7 +1,7 @@
 # ArriveBCN: A Paperwork Guide for People Moving to Barcelona
 
 !!! info "Live, with a full set of BA artifacts"
-    ArriveBCN is live at [arrivebcn.com](https://arrivebcn.com). The BA artifacts are done: functional specification, stakeholder map, personas, as-is journey map, BPMN process model, MoSCoW backlog and KPIs. The product keeps evolving as the backlog is worked through.
+    ArriveBCN is live at [arrivebcn.com](https://arrivebcn.com). The BA artifacts are done: functional specification, stakeholder map, personas, as-is journey map, BPMN process model, MoSCoW backlog, KPIs and user acceptance testing. The product keeps evolving as the backlog is worked through.
 
 **Role:** Founder, analyst and builder (my own project) · **Tools:** MkDocs Material, GitHub Actions, Python · **BA techniques:** decision modelling, requirements traceability, change and impact monitoring, feedback loops
 
@@ -57,6 +57,7 @@ Readers can report a mistake, a broken link or a situation the guides don't cove
 - [x] [As-is journey map](../business-analysis/arrivebcn/journey-map.md) of a typical arrival, with pain points
 - [x] [Process model in BPMN 2.0](../business-analysis/arrivebcn/process-model.md) of getting a TIE, with a downloadable .bpmn file
 - [x] [MoSCoW-prioritised backlog](../business-analysis/arrivebcn/moscow-backlog.md) for the next features
+- [x] [User acceptance testing](../business-analysis/arrivebcn/uat.md): 34 scripted tests against the spec, all passed, with sign-off
 - [x] [KPIs](../business-analysis/arrivebcn/kpis.md): what success looks like and how it's measured
 
 [Visit arrivebcn.com](https://arrivebcn.com){ .md-button .md-button--primary }

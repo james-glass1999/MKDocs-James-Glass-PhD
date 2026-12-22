@@ -56,7 +56,7 @@ I write requirements developers and testers can use, and prioritise them with st
 
 **Where I've done it:**
 
-- **ArriveBCN:** a full functional specification with 5 user stories, 15 acceptance criteria, 10 functional requirements and a traceability matrix. [Functional spec](business-analysis/arrivebcn-functional-spec.md)
+- **ArriveBCN:** a full functional specification with 5 user stories, 14 acceptance criteria, 10 functional requirements and a traceability matrix. [Functional spec](business-analysis/arrivebcn-functional-spec.md)
 - **King:** MoSCoW prioritisation of requirements for the new platform. [Case study](case-studies/docs-platform-migration.md)
 - **Lirafin:** a MoSCoW-prioritised backlog of 21 user stories, checked against INVEST. [User stories and use cases](business-analysis/user-stories-and-use-cases.md)
 - **Restaurant search:** findings turned into business rules and acceptance criteria. [Restaurant search](sql-examples/new-york-restaurants.md)
