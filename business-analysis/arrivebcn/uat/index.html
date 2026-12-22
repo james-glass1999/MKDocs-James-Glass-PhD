@@ -2780,6 +2780,8 @@
 <p><strong>Project:</strong> <a href="https://arrivebcn.com">ArriveBCN</a> · <strong>Artifact:</strong> UAT plan and results · <strong>Version:</strong> 1.0, December 2026 · <strong>Author:</strong> James Glass</p>
 <h2 id="purpose">Purpose</h2>
 <p>This document checks the planner against its requirements: every rule in the decision table and every acceptance criterion in the <a href="../../arrivebcn-functional-spec/">functional specification</a>. It closes the loop from requirement to test to sign-off.</p>
+<p><img alt="The ArriveBCN planner with four questions answered on the left and a 7-step route on the right, starting with &quot;Get your visa or residence permit&quot;" src="../../../assets/ba/planner-route-r08.png" /></p>
+<p class="fig-caption"><strong>Figure 1. The planner under test:</strong> route R08 (passport from outside the EU, working for a company, no visa yet, own rental contract). The four answers give a 7-step route, as the decision table expects. This is test TC-R08 below.</p>
 <h2 id="plan">Plan</h2>
 <table>
 <thead>
@@ -3185,7 +3187,38 @@
 </tbody>
 </table>
 <h2 id="issues-found">Issues found</h2>
-<p><strong>No defects in the planner.</strong> The first run reported three failures, but all three were mistakes in my test script, not the planner: one test read the step counter instead of the question counter, and two clicked a section closed before reading it. I fixed the script and reran the whole set. Checking a failure before logging it as a defect is part of the process: a false defect wastes the developer's time.</p>
+<p><strong>Scripted run: no planner defects.</strong> The first run reported three failures, but all three were mistakes in my test script, not the planner: one test read the step counter instead of the question counter, and two clicked a section closed before reading it. I fixed the script and reran the whole set. Checking a failure before logging it as a defect is part of the process: a false defect wastes the developer's time.</p>
+<p><strong>Review of the results: one minor defect.</strong> Looking at the screenshot in Figure 1, I noticed the visa step showed a tip about freelancing on a route for someone working for a company. The tip was fixed text, so it appeared on every non-EU route without a visa, whatever the activity.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Defect</strong></td>
+<td><a href="https://github.com/james-glass1999/arrivebcn/issues/73">Issue #73</a>: freelance tip shown on every non-EU visa step</td>
+</tr>
+<tr>
+<td><strong>Severity</strong></td>
+<td>Minor: wrong advice text, but no wrong step or order</td>
+</tr>
+<tr>
+<td><strong>Why the tests missed it</strong></td>
+<td>AC-01.3 checked that each step <em>has</em> a tip, not that the tip fits the route</td>
+</tr>
+<tr>
+<td><strong>Fix</strong></td>
+<td>The freelance tip now shows only on freelance routes; other routes get a general tip. Fixed in English and Spanish and checked in a browser on both routes</td>
+</tr>
+<tr>
+<td><strong>Lesson</strong></td>
+<td>A test that checks content exists doesn't check it's right. Future test scripts will also check route-specific text</td>
+</tr>
+</tbody>
+</table>
 <h2 id="sign-off">Sign-off</h2>
 <p>All 34 tests passed against the exit criteria. The planner is accepted as meeting the functional specification as of 22 December 2026.</p>
 <p><strong>Signed off by:</strong> James Glass, as product owner. On this project I'm both analyst and product owner. In a team, I'd prepare the evidence and the business owner would give the sign-off.</p>

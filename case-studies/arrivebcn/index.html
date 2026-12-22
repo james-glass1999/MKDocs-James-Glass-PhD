@@ -2717,6 +2717,12 @@
   G -- Yes --&gt; H[Open an issue to&lt;br/&gt;check the source]</code></pre>
 <p>This turns "is our guide still right?" from a guess into a work queue: each change arrives with the exact lines added and removed and the guide that needs reviewing. A second daily check catches broken links.</p>
 <p>In December 2026 I fixed the causes of 38 false alerts and added an AI step that drafts an impact note for each real change. See <a href="../arrivebcn-ai-impact-assistant/">the AI change-impact assistant</a>.</p>
+<p>Later that month I triaged the open issue queue: 26 issues, of which only 2 needed action. The rest came from two process problems, so I fixed the process rather than just closing the issues:</p>
+<ul>
+<li><strong>Duplicate alerts:</strong> the link checker opened a new issue every day, even when the only problem was a slow site. It now keeps one issue updated and only raises it for real errors. That cleared 13 duplicates.</li>
+<li><strong>Blocked sources:</strong> one ministry site blocks automated checks, so 6 pages showed as "unreachable" every day. These are now checked by hand once a month instead.</li>
+</ul>
+<p>Triage also turned up a real discrepancy: the guide and the official page show different prices for a transport pass. It's logged as an issue to check against the 2027 fare update.</p>
 <h3 id="feedback-loop">Feedback loop</h3>
 <p>Readers can report a mistake, a broken link or a situation the guides don't cover by email. Reports feed directly into guide updates. A "Was this helpful?" button on every guide is next in the <a href="../../business-analysis/arrivebcn/moscow-backlog/#must-have">backlog</a>.</p>
 <h2 id="ba-artifacts">BA artifacts</h2>
