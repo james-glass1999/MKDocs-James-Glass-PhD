@@ -87,6 +87,8 @@ This map follows one newcomer through a typical arrival in Barcelona **as it hap
 | Daily life | DGT appointments and the UK licence deadline | Explain the 6-month rule for UK licences and how to start the exchange | **Done:** the driving licence guide |
 | Throughout | The waiting is stressful | A short, reassuring note that delays are normal | **Not yet:** a candidate for the backlog |
 
+The same process is modelled formally in the [BPMN process model](process-model.md).
+
 ## Limits
 
 This is one persona's journey. EU newcomers (green NIE) and new autónomos follow different routes. The survey is small (19 responses) and most respondents arrived more than 3 years ago, so some steps may have changed since. The feelings and scores are my interpretation of the survey answers, not measured data.

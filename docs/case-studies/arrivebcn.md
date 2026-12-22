@@ -1,7 +1,7 @@
 # ArriveBCN: A Paperwork Guide for People Moving to Barcelona
 
 !!! info "Live, with a full set of BA artifacts"
-    ArriveBCN is live at [arrivebcn.com](https://arrivebcn.com). All six BA artifacts are done: functional specification, stakeholder map, personas, as-is journey map, MoSCoW backlog and KPIs. The product keeps evolving as the backlog is worked through.
+    ArriveBCN is live at [arrivebcn.com](https://arrivebcn.com). The BA artifacts are done: functional specification, stakeholder map, personas, as-is journey map, BPMN process model, MoSCoW backlog and KPIs. The product keeps evolving as the backlog is worked through.
 
 **Role:** Founder, analyst and builder (my own project) · **Tools:** MkDocs Material, GitHub Actions, Python · **BA techniques:** decision modelling, requirements traceability, change and impact monitoring, feedback loops
 
@@ -53,6 +53,7 @@ Readers can report a mistake, a broken link or a situation the guides don't cove
 - [x] [Stakeholder map](../business-analysis/arrivebcn/stakeholder-map.md): newcomers, helpers and official bodies, backed by a 19-response survey
 - [x] [User personas](../business-analysis/arrivebcn/personas.md) for the main newcomer types
 - [x] [As-is journey map](../business-analysis/arrivebcn/journey-map.md) of a typical arrival, with pain points
+- [x] [Process model in BPMN 2.0](../business-analysis/arrivebcn/process-model.md) of getting a TIE, with a downloadable .bpmn file
 - [x] [MoSCoW-prioritised backlog](../business-analysis/arrivebcn/moscow-backlog.md) for the next features
 - [x] [KPIs](../business-analysis/arrivebcn/kpis.md): what success looks like and how it's measured
 

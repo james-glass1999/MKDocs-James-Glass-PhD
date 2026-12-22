@@ -8,6 +8,7 @@
 | [Stakeholder map](stakeholder-map.md) | Newcomers, helpers and official bodies, with influence and interest, backed by a 19-response survey | Done |
 | [User personas](personas.md) | Four survey-based personas: UK lifestyle mover, EU worker, non-EU professional, new autónomo | Done |
 | [As-is journey map](journey-map.md) | Sarah's arrival stage by stage, with pain points, feelings and opportunities for ArriveBCN | Done |
+| [Process model (BPMN)](process-model.md) | BPMN 2.0 model of getting a TIE, with swimlanes for the newcomer, bank and police; downloadable .bpmn file | Done |
 | [MoSCoW backlog](moscow-backlog.md) | 13 items prioritised as Must, Should, Could and Won't, each traced to the research | Done |
 | [KPIs](kpis.md) | Eight KPIs for reach, use, value and accuracy, with sources, baselines and targets | Done |
 
