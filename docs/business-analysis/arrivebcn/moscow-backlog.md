@@ -44,6 +44,20 @@ These came out of the same research and are live on the site, so they aren't in 
 | C1 | **Email alerts when a rule changes**, using the existing monitoring | All personas | Planned in the original project plan; contradictory and stale information was a problem for 6 of 19 | M |
 | C2 | **A third language** | Amira | One survey respondent asked for instructions in at least 3 main languages | L |
 | C3 | **A short, clearly labelled list of vetted gestorías and lawyers**, possibly with referral links | Newcomers with complex cases | 7 of 19 paid for help; the stakeholder map recommends saying plainly when a case needs a professional | M |
+| C4 | **A "Leaving Barcelona" guide**: tax, deregistering, unemployment benefit, pension, lease and deposit, padrón, residence card and car | Residents who have lived here a few years and are moving abroad | Scope change: not backed by the survey, which only asked about arriving. Raised by the product owner. | M |
+
+### Scope change: C4
+
+C4 widens ArriveBCN from arriving to leaving, so I logged it here rather than adding it straight to the site. A research draft exists, fact-checked against official sources, but it's kept off the live site.
+
+**Acceptance criteria before it goes live:**
+
+1. Every step links to an official source, and anything that can't be confirmed is cut rather than guessed.
+2. The guide is reviewed by the product owner.
+3. A Spanish version is published at the same time.
+4. Its official sources are added to the daily page monitor.
+5. Its home on the site is decided, for example a "When you leave" section, so it doesn't blur the "arrive" focus.
+6. Its use is measured like the other guides (see [KPIs](kpis.md)), to show whether leaving deserves more than a Could have.
 
 ## Won't have (this time)
 
@@ -67,6 +81,7 @@ These came out of the same research and are live on the site, so they aren't in 
 | C1 | Contradictory, stale information | [Survey at a glance](stakeholder-map.md#survey-at-a-glance) |
 | C2 | Language barrier | [Persona: Amira](personas.md#amira-non-eu-professional) |
 | C3 | Many people pay for help | [Survey at a glance](stakeholder-map.md#survey-at-a-glance) |
+| C4 | Paperwork when leaving Spain | None yet: a scope change, to be validated by measuring use |
 
 ## Next
 
