@@ -68,6 +68,13 @@ C4 widens ArriveBCN from arriving to leaving, so I logged it here rather than ad
 | W3 | **Publishing rule changes without human review** | Accuracy is the site's main value. Excluded in the project plan. |
 | W4 | **City sections for other Spanish cities** | The Spain-wide guides already apply everywhere, but local pages need monitoring too. Revisit once Barcelona usage shows demand. |
 
+## Progress
+
+| ID | Status | What's done |
+|---|---|---|
+| M3 | **Mostly done** (22 Dec 2026) | The planner now shows what each step **needs** and what it **unlocks**, and a "Stuck in a loop?" section gives the official ways out of the common loops: padrón without your own contract, NIE before signing a lease, a bank account without an NIE. Prompted by a second comment from the same property company founder. **Still to do:** what to offer a landlord when you don't have Spanish payslips. |
+| S3 | **Drafted, in review** | A "Buying property? Get your NIE before the notary date" section for the NIE guide, in English and Spanish, with official sources. Not live yet. |
+
 ## Traceability
 
 | Item | Pain point or need | Source |
