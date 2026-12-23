@@ -989,6 +989,8 @@
       
         
       
+        
+      
     
     
     
@@ -1145,6 +1147,34 @@
     
   
     As-Is Journey Map
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../to-be-journey-map/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    To-Be Journey Map
   
 
     
@@ -1390,6 +1420,17 @@
     <span class="md-ellipsis">
       
         Sign-off
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#regression-test-new-features-december-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Regression test: new features (December 2026)
       
     </span>
   </a>
@@ -3222,8 +3263,89 @@
 <h2 id="sign-off">Sign-off</h2>
 <p>All 34 tests passed against the exit criteria. The planner is accepted as meeting the functional specification as of 22 December 2026.</p>
 <p><strong>Signed off by:</strong> James Glass, as product owner. On this project I'm both analyst and product owner. In a team, I'd prepare the evidence and the business owner would give the sign-off.</p>
+<h2 id="regression-test-new-features-december-2026">Regression test: new features (December 2026)</h2>
+<p>After the first sign-off, the planner changed: every step now shows what it <strong>needs</strong> and <strong>unlocks</strong>, a "Stuck in a loop?" section was added from stakeholder feedback, and the freelance tip was fixed. Four backlog items were also built: route counting (S1), "Was this page helpful?" (M1), a note that waiting is normal (M2) and a renting section (M3). A change in scope means retesting, so I wrote 26 new tests and ran them in a browser against the draft build <strong>before release</strong>, in English and Spanish.</p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>What it checks</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R1</td>
+<td>Needs and Unlocks shown on every step, for all 32 answer combinations</td>
+<td>Pass (EN, ES)</td>
+</tr>
+<tr>
+<td>R2</td>
+<td>The freelance visa tip shows only on freelance routes (regression test for issue #73)</td>
+<td>Pass (EN, ES)</td>
+</tr>
+<tr>
+<td>R3</td>
+<td>The "waiting is normal" note shows with every route</td>
+<td>Pass (EN, ES)</td>
+</tr>
+<tr>
+<td>R4</td>
+<td>One anonymous route event per answer combination (S1, feeds KPI K3)</td>
+<td>Pass (EN, ES): 32 events for 32 combinations</td>
+</tr>
+<tr>
+<td>R5</td>
+<td>The note is hidden when no route is shown</td>
+<td>Pass (EN, ES)</td>
+</tr>
+<tr>
+<td>R6</td>
+<td>Reopening the page with saved answers doesn't count a new route</td>
+<td>Pass (EN, ES)</td>
+</tr>
+<tr>
+<td>R7</td>
+<td>"Stuck in a loop?" shows its cards</td>
+<td>Pass (EN, ES)</td>
+</tr>
+<tr>
+<td>F1</td>
+<td>"Was this page helpful?" shows on guide pages</td>
+<td>Pass (EN, ES)</td>
+</tr>
+<tr>
+<td>F2</td>
+<td>An answer sends one anonymous event and shows a thank-you</td>
+<td>Pass (EN, ES) after fix</td>
+</tr>
+<tr>
+<td>F3</td>
+<td>The answer is remembered: no second vote after reloading</td>
+<td>Pass (EN, ES) after fix</td>
+</tr>
+<tr>
+<td>F4</td>
+<td>The new renting section is on the page</td>
+<td>Pass (EN, ES)</td>
+</tr>
+<tr>
+<td>F5</td>
+<td>The report-a-mistake email link still works</td>
+<td>Pass (EN, ES)</td>
+</tr>
+<tr>
+<td>F6–F7</td>
+<td>The feedback box doesn't appear on the homepage or the guides index</td>
+<td>Pass</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Result: 26 of 26 passed.</strong></p>
+<p><strong>One defect found and fixed before release.</strong> On the first run, F2 and F3 failed: after answering "Was this page helpful?", the Yes and No buttons stayed on screen, so a visitor could vote again. The cause was a style rule that overrode the code hiding the buttons. I fixed it, and the full set passed on the rerun. Unlike the first UAT, this test found a real defect, and it found it before any user saw it.</p>
+<p><strong>Lesson applied:</strong> following issue #73, R2 checks that the tip text fits each route, not just that a tip exists.</p>
 <h2 id="next">Next</h2>
-<p>The test scripts can be rerun after every change to the planner, so a future change that breaks a route is caught before users see it. The next step is to run them automatically in GitHub Actions whenever the planner changes.</p>
+<p>The test scripts can be rerun after every change to the planner, so a future change that breaks a route is caught before users see it, as the regression test above showed. The next step is to run them automatically in GitHub Actions whenever the planner changes.</p>
 
 
 
