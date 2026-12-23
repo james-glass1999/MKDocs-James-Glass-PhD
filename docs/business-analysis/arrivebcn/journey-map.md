@@ -80,12 +80,12 @@ This map follows one newcomer through a typical arrival in Barcelona **as it hap
 |---|---|---|---|
 | Before moving | No single source shows the route in order | A planner that gives each person an ordered route | **Done:** the planner |
 | Before moving | Contradictory, stale information | Official links, "last checked" dates, daily monitoring of official pages | **Done** |
-| Settling in | The rental and padrón loop | Explain what landlords ask for and how to register without a long contract | **Partly done:** the renting and padrón guides; finding a rental before paperwork isn't covered |
+| Settling in | The rental and padrón loop | Explain what landlords ask for and how to register without a long contract | **Done:** the renting and padrón guides, a "Renting before your paperwork is ready" section and "Stuck in a loop?" in the planner (December 2026) |
 | Residence card | No appointments | Explain how and where to book, and that appointments are free | **Done:** the appointments guide |
 | Residence card | Paying the fee before the appointment | Tell people to pay the fee in advance | **Done:** in the TIE guide |
 | Daily life | NIE and bank account loop | Explain that a non-resident account can be opened with a passport | **Done:** the bank account guide |
 | Daily life | DGT appointments and the UK licence deadline | Explain the 6-month rule for UK licences and how to start the exchange | **Done:** the driving licence guide |
-| Throughout | The waiting is stressful | A short, reassuring note that delays are normal | **Not yet:** a candidate for the backlog |
+| Throughout | The waiting is stressful | A short, reassuring note that delays are normal | **Done:** a "Waiting is normal" note in the planner and the appointments and TIE guides (backlog M2) |
 
 The same process is modelled formally in the [BPMN process model](process-model.md).
 
