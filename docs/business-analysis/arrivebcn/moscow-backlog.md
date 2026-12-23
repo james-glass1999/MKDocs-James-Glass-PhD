@@ -72,7 +72,10 @@ C4 widens ArriveBCN from arriving to leaving, so I logged it here rather than ad
 
 | ID | Status | What's done |
 |---|---|---|
-| M3 | **Mostly done** (22 Dec 2026) | The planner now shows what each step **needs** and what it **unlocks**, and a "Stuck in a loop?" section gives the official ways out of the common loops: padrón without your own contract, NIE before signing a lease, a bank account without an NIE. Prompted by a second comment from the same property company founder. **Still to do:** what to offer a landlord when you don't have Spanish payslips. |
+| M1 | **Built and tested, in review** | "Was this page helpful?" on every guide, counted anonymously, plus the existing report-a-mistake link. Feeds KPI K4. |
+| M2 | **Built and tested, in review** | A note that waiting is normal, with the survey figure, in the planner results and the appointments and TIE guides. |
+| S1 | **Built and tested, in review** | An anonymous event each time the planner shows a route. Feeds KPI K3. |
+| M3 | **Mostly done** (22 Dec 2026) | The planner now shows what each step **needs** and what it **unlocks**, and a "Stuck in a loop?" section gives the official ways out of the common loops: padrón without your own contract, NIE before signing a lease, a bank account without an NIE. Prompted by a second comment from the same property company founder. **Built and tested, in review:** what to offer a landlord before your paperwork is ready. |
 | S3 | **Drafted, in review** | A "Buying property? Get your NIE before the notary date" section for the NIE guide, in English and Spanish, with official sources. Not live yet. |
 
 ## Traceability

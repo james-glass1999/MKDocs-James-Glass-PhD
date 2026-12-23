@@ -103,6 +103,32 @@ All 34 tests passed against the exit criteria. The planner is accepted as meetin
 
 **Signed off by:** James Glass, as product owner. On this project I'm both analyst and product owner. In a team, I'd prepare the evidence and the business owner would give the sign-off.
 
+## Regression test: new features (December 2026)
+
+After the first sign-off, the planner changed: every step now shows what it **needs** and **unlocks**, a "Stuck in a loop?" section was added from stakeholder feedback, and the freelance tip was fixed. Four backlog items were also built: route counting (S1), "Was this page helpful?" (M1), a note that waiting is normal (M2) and a renting section (M3). A change in scope means retesting, so I wrote 26 new tests and ran them in a browser against the draft build **before release**, in English and Spanish.
+
+| ID | What it checks | Result |
+|---|---|---|
+| R1 | Needs and Unlocks shown on every step, for all 32 answer combinations | Pass (EN, ES) |
+| R2 | The freelance visa tip shows only on freelance routes (regression test for issue #73) | Pass (EN, ES) |
+| R3 | The "waiting is normal" note shows with every route | Pass (EN, ES) |
+| R4 | One anonymous route event per answer combination (S1, feeds KPI K3) | Pass (EN, ES): 32 events for 32 combinations |
+| R5 | The note is hidden when no route is shown | Pass (EN, ES) |
+| R6 | Reopening the page with saved answers doesn't count a new route | Pass (EN, ES) |
+| R7 | "Stuck in a loop?" shows its cards | Pass (EN, ES) |
+| F1 | "Was this page helpful?" shows on guide pages | Pass (EN, ES) |
+| F2 | An answer sends one anonymous event and shows a thank-you | Pass (EN, ES) after fix |
+| F3 | The answer is remembered: no second vote after reloading | Pass (EN, ES) after fix |
+| F4 | The new renting section is on the page | Pass (EN, ES) |
+| F5 | The report-a-mistake email link still works | Pass (EN, ES) |
+| F6–F7 | The feedback box doesn't appear on the homepage or the guides index | Pass |
+
+**Result: 26 of 26 passed.**
+
+**One defect found and fixed before release.** On the first run, F2 and F3 failed: after answering "Was this page helpful?", the Yes and No buttons stayed on screen, so a visitor could vote again. The cause was a style rule that overrode the code hiding the buttons. I fixed it, and the full set passed on the rerun. Unlike the first UAT, this test found a real defect, and it found it before any user saw it.
+
+**Lesson applied:** following issue #73, R2 checks that the tip text fits each route, not just that a tip exists.
+
 ## Next
 
-The test scripts can be rerun after every change to the planner, so a future change that breaks a route is caught before users see it. The next step is to run them automatically in GitHub Actions whenever the planner changes.
+The test scripts can be rerun after every change to the planner, so a future change that breaks a route is caught before users see it, as the regression test above showed. The next step is to run them automatically in GitHub Actions whenever the planner changes.

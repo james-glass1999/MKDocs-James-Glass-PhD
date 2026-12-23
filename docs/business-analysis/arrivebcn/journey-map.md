@@ -95,4 +95,4 @@ This is one persona's journey. EU newcomers (green NIE) and new autónomos follo
 
 ## Next
 
-The gaps in the last table feed the [MoSCoW backlog](moscow-backlog.md).
+The gaps in the last table feed the [MoSCoW backlog](moscow-backlog.md). The [to-be journey map](to-be-journey-map.md) shows the same journey with ArriveBCN.
